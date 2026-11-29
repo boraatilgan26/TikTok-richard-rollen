@@ -4,6 +4,7 @@
   "private": true,
   "description": "Richard-Rollen: TikTok-Serie im Flat-Chibi-Stil",
   "dependencies": {
+    "@fontsource/montserrat": "^5.3.0",
     "@fontsource/nunito": "^5.0.0",
     "three": "^0.160.0"
   }
