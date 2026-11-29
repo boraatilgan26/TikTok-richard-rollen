@@ -166,3 +166,102 @@ export function makeChunks(words, capMap = {}, maxWords = 4) {
   chunks.forEach((c, i) => { c.end = i + 1 < chunks.length ? chunks[i + 1].s : c.e + 0.8; });
   return chunks;
 }
+
+// ======================= v2: realistischere Optik =======================
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.55;
+
+export const composer = new EffectComposer(renderer);
+composer.setSize(W, H);
+composer.addPass(new RenderPass(scene, camera));
+export const bokeh = new BokehPass(scene, camera, { focus: 10, aperture: 0.0, maxblur: 0.008 });
+composer.addPass(bokeh);
+export const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.18, 0.5, 0.92);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
+/** Rendern mit Nachbearbeitung. dof = { focus, aperture } oder null */
+export function render3d(dof = null) {
+  bokeh.enabled = !!dof;
+  if (dof) { bokeh.uniforms.focus.value = dof.focus; bokeh.uniforms.aperture.value = dof.aperture ?? 0.0025; bokeh.uniforms.maxblur.value = dof.maxblur ?? 0.01; }
+  composer.render();
+}
+
+/** abgerundete Box (wirkt wie gerendert) */
+export function rbox(w, h, d, material, x = 0, y = 0, z = 0, parent = scene, r = null) {
+  const rad = r ?? Math.min(w, h, d) * 0.12;
+  const m = new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 3, rad), material); m.position.set(x, y, z);
+  m.castShadow = true; m.receiveShadow = true; parent.add(m); return m;
+}
+
+/** stilisierte Person (Arbeiter). Füße bei y=0, Höhe ~1.8. Gibt Gruppe mit .arms zurück */
+export function worker({ shirt = 0x2f4f8a, pants = 0x2a3550, vest = 0xff7a1a, helmet = 0xf5c400, skin = 0xe8b894, hair = 0x3a2a20, vestOn = true, helmetOn = true } = {}, parent = scene) {
+  const g = new THREE.Group(); parent.add(g);
+  const mSkin = mat(skin, { rough: 0.6 }), mShirt = mat(shirt, { rough: 0.85 }), mPants = mat(pants, { rough: 0.9 });
+  const legL = rbox(0.17, 0.85, 0.2, mPants, -0.11, 0.45, 0, g), legR = rbox(0.17, 0.85, 0.2, mPants, 0.11, 0.45, 0, g);
+  rbox(0.2, 0.12, 0.32, mat(0x2a2018), -0.11, 0.06, 0.05, g); rbox(0.2, 0.12, 0.32, mat(0x2a2018), 0.11, 0.06, 0.05, g);
+  const torso = rbox(0.46, 0.62, 0.26, mShirt, 0, 1.18, 0, g, 0.08);
+  if (vestOn) { rbox(0.48, 0.5, 0.28, mat(vest, { rough: 0.7, emissive: 0x2a1000 }), 0, 1.22, 0, g, 0.07); for (const y of [1.12, 1.3]) box(0.49, 0.04, 0.29, mat(0xe8e8e8, { rough: 0.3, metal: 0.4 }), 0, y, 0, g, false); }
+  const arms = [];
+  for (const sx of [-1, 1]) { const a = new THREE.Group(); a.position.set(sx * 0.29, 1.45, 0); g.add(a); rbox(0.13, 0.55, 0.14, mShirt, 0, -0.27, 0, a, 0.05); sphere(0.075, mSkin, 0, -0.58, 0, a); arms.push(a); }
+  const head = new THREE.Group(); head.position.y = 1.65; g.add(head);
+  sphere(0.14, mSkin, 0, 0, 0, head).scale.set(1, 1.12, 1);
+  if (helmetOn) { const hm = new THREE.Mesh(new THREE.SphereGeometry(0.165, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat(helmet, { rough: 0.35 })); hm.position.y = 0.03; hm.castShadow = true; head.add(hm); cyl(0.2, 0.2, 0.02, mat(helmet, { rough: 0.35 }), 0, 0.03, 0.02, head); }
+  else { const hr = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2.2), mat(hair)); hr.position.y = 0.02; head.add(hr); }
+  g.userData = { arms, legL, legR, head };
+  return g;
+}
+/** einfache Lauf-/Arbeits-Animation */
+export function animWorker(wk, t, mode = 'idle') {
+  const { arms, legL, legR } = wk.userData;
+  if (mode === 'walk') { const s = Math.sin(t * 7); arms[0].rotation.x = s * 0.6; arms[1].rotation.x = -s * 0.6; legL.rotation.x = -s * 0.5; legR.rotation.x = s * 0.5; }
+  else if (mode === 'dig') { const s = Math.sin(t * 4); arms[0].rotation.x = -1.2 + s * 0.6; arms[1].rotation.x = -1.2 + s * 0.6; wk.rotation.x = 0.15 + s * 0.08; }
+  else { arms[0].rotation.x = Math.sin(t * 1.5) * 0.05; arms[1].rotation.x = -Math.sin(t * 1.5) * 0.05; }
+}
+
+// ---------- Untertitel v2: fett, Kontur, aktives Wort gelb, Pop-in ----------
+export function subtitle2(chunk, T, y = H * 0.66) {
+  if (!chunk) return;
+  const F = 'Montserrat, "Liberation Sans", sans-serif';
+  const size = 50; ctx.font = `900 ${size}px ${F}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  const ws = chunk.wordsT; // [{w,s,e}]
+  // Zeilen umbrechen (max 560px)
+  const lines = [[]]; let lw = 0; const space = ctx.measureText(' ').width;
+  for (const x of ws) { const wW = ctx.measureText(x.w).width; if (lw + wW > 560 && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push({ ...x, wW }); lw += wW + space; }
+  const k = Math.min(1, (T - chunk.s + 0.05) / 0.12); const pop = 0.85 + 0.15 * (1 - Math.pow(1 - k, 3)) + Math.sin(Math.min(1, k) * Math.PI) * 0.05;
+  ctx.save(); ctx.translate(W / 2, y); ctx.scale(pop, pop); ctx.translate(-W / 2, -y);
+  lines.forEach((ln, li) => {
+    const total = ln.reduce((a, x) => a + x.wW, 0) + space * (ln.length - 1);
+    let x0 = W / 2 - total / 2; const yy = y + (li - (lines.length - 1) / 2) * (size * 1.2);
+    for (const x of ln) {
+      const active = T >= x.s - 0.03 && T < x.e + 0.08;
+      ctx.lineJoin = 'round'; ctx.lineWidth = 10; ctx.strokeStyle = 'rgba(0,0,0,0.92)';
+      ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 4;
+      ctx.strokeText(x.w, x0, yy); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      ctx.fillStyle = active ? '#ffd93d' : '#ffffff'; ctx.fillText(x.w, x0, yy);
+      x0 += x.wW + space;
+    }
+  });
+  ctx.restore();
+}
+/** Chunks mit Wortzeiten (für subtitle2) */
+export function makeChunks2(words, capMap = {}, maxWords = 3) {
+  const out = []; let cur = null;
+  words.forEach(x => {
+    if (!cur) cur = { s: x.s, wordsT: [] };
+    let w = x.w; for (const [a, b] of Object.entries(capMap)) if (w === a) w = b;
+    cur.wordsT.push({ w, s: x.s, e: x.e }); cur.e = x.e;
+    if (/[.,?!:;]$/.test(x.w) || cur.wordsT.length >= maxWords) { out.push(cur); cur = null; }
+  });
+  if (cur) out.push(cur);
+  out.forEach((c, i) => { c.end = i + 1 < out.length ? out[i + 1].s : c.e + 0.8; });
+  return out;
+}
