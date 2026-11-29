@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><canvas id="out" width="720" height="1280"></canvas>
+<script type="module">
+const params = new URLSearchParams(location.search);
+await document.fonts.load('400 40px "Liberation Sans"');
+await import('/' + params.get('video') + '/video.js');
+window.READY = true;
+</script></body></html>

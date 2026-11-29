@@ -2,3 +2,6 @@ node_modules/
 videos/*/stills/
 videos/*/*.mp4
 videos/*/audio/*.wav
+videos3d/*/stills/
+videos3d/*/*.mp4
+videos3d/*/audio/*.wav
