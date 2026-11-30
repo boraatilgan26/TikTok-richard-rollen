@@ -12,6 +12,11 @@ Referenz: 3 Videos vom Kanal „Mildly Elsewhere“ (stilisierte 3D-Renderings, 
 - Optik nah an den Referenzen: Querschnitte mit Erdschichten, Arbeiter mit Warnweste/Helm, abgerundete Kanten, Tiefenschärfe in Nahaufnahmen, 2D-Labels (Maße/Temperaturen).
 - 720×1280, 24 fps. Stimme Rob (eleven_v4), Tempo 1.0, EIN Take.
 
+## Cover (Wunsch des Nutzers: JEDES Video mit Cover)
+- `node engine3d/cover.mjs videos3d/eXX --t <Sekunde> --title "ZEILE1|ZEILE2|ZEILE3" --hl 1` → `videos3d/eXX/cover.jpg` (1080×1920).
+  Frame ohne Untertitel, oben abgedunkelt, Titel als „Warum …?“-Frage, Schlüsselwort groß in Gelb (`--hl` = Zeilenindex).
+- Frame mit klarem Querschnitt/Motiv wählen, ohne 2D-Labels. Cover zusammen mit MP4 + caption.txt schicken und committen.
+
 ## Technik
 - `engine3d/world.js`: Three.js-Welt (Licht/Schatten, Himmel, Bausteine box/cyl/tree/car/water/particles), Kamera `camPath`,
   2D-Kompositor `composite` (Whip-Blur, Tönung, Overlays), `subtitle`, `makeChunks`.

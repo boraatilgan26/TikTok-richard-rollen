@@ -1,6 +1,7 @@
 # Richard-Rollen (TikTok, deutsch)
 
 > NEU ab 29.11.2026: Der Nutzer will Videos im 3D-Erklärformat (Referenz „Mildly Elsewhere“). Siehe `videos3d/README.md`.
+> Jedes 3D-Video bekommt ein Cover (`engine3d/cover.mjs`) – mit MP4 + Caption schicken.
 > Die Richard-Rollen-Serie unten ist pausiert.
 
 Täglich ein 9:16-Video (~60 s) im Flat-Chibi-Stil: „Heute ist Richard [Rolle].“ Format, Hook, Szenenaufbau und Lore stehen in

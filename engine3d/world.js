@@ -140,6 +140,7 @@ export function wrapLines(text, max) {
   if (cur) lines.push(cur); return lines;
 }
 export function subtitle(text, y = H * 0.67) {
+  if (window.NO_SUBS) return;
   if (!text) return;
   const lines = wrapLines(text, 400);
   ctx.font = '400 40px "Liberation Sans", Arial, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -229,7 +230,7 @@ export function animWorker(wk, t, mode = 'idle') {
 
 // ---------- Untertitel v2: fett, Kontur, aktives Wort gelb, Pop-in ----------
 export function subtitle2(chunk, T, y = H * 0.66) {
-  if (!chunk) return;
+  if (!chunk || window.NO_SUBS) return;
   const F = 'Montserrat, "Liberation Sans", sans-serif';
   const size = 50; ctx.font = `900 ${size}px ${F}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   const ws = chunk.wordsT; // [{w,s,e}]
