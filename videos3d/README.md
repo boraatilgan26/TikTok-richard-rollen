@@ -22,4 +22,4 @@ Referenz: 3 Videos vom Kanal „Mildly Elsewhere“ (stilisierte 3D-Renderings, 
 ## Folgen
 - e01 – Warum Brücken atmen (Dehnungsfuge/Fingerübergang, Lager) – 56 s
 - e02 – Warum deine Wasserleitung so tief liegt (Frostgrenze 0,8–1 m, Eis +9 %, 10 m ≈ 10 °C, unter dem Fundament, Absperrventil Gartenhahn) – 73 s
-- e03 – Warum liegt Schotter unter den Schienen? (Lastverteilung, Drainage, gebrochenes Gestein 31,5/63 mm, lückenlos verschweißt, bis 60 °C, Gleisverwerfung, Stopfmaschine) – 78 s
+- e03 – Warum liegt Schotter unter den Schienen? (Lastverteilung, Drainage, gebrochenes Gestein 31,5/63 mm, lückenlos verschweißt, bis 60 °C, Gleisverwerfung, Stopfmaschine) – 77 s
