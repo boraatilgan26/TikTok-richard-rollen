@@ -1,4 +1,9 @@
-# Richard-Rollen (TikTok, deutsch)
+# TikTok-Videos (deutsch)
+
+> AKTUELL ab 01.12.2026: Serie „Meistgesucht – die meistgesuchte Person jedes Landes“. Siehe `videos2d/README.md`.
+> Jedes Video mit Cover. Nächstes Land: aus den Kommentaren (Nutzer fragen), sonst selbst wählen.
+
+## Richard-Rollen (pausiert)
 
 > NEU ab 29.11.2026: Der Nutzer will Videos im 3D-Erklärformat (Referenz „Mildly Elsewhere“). Siehe `videos3d/README.md`.
 > Jedes 3D-Video bekommt ein Cover (`engine3d/cover.mjs`) – mit MP4 + Caption schicken.

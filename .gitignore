@@ -5,3 +5,6 @@ videos/*/audio/*.wav
 videos3d/*/stills/
 videos3d/*/*.mp4
 videos3d/*/audio/*.wav
+videos2d/*/stills/
+videos2d/*/*.mp4
+videos2d/*/audio/*.wav

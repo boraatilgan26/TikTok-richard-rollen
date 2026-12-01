@@ -3,12 +3,14 @@
 <style>
 @font-face{font-family:Montserrat;font-weight:800;src:url(/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
 @font-face{font-family:Montserrat;font-weight:900;src:url(/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:Anton;src:url(/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:JBMono;src:url(/engine2d/fonts/JetBrainsMono-Regular.ttf)}
 html,body{margin:0;background:#000}</style>
-<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","d3-geo":"/node_modules/d3-geo/dist/d3-geo.mjs","d3-array":"/node_modules/d3-array/dist/d3-array.mjs","internmap":"/node_modules/internmap/src/index.js","topojson-client":"/node_modules/topojson-client/src/index.js"}}</script>
 </head><body><canvas id="out" width="720" height="1280"></canvas>
 <script type="module">
 const params = new URLSearchParams(location.search);
-await document.fonts.load('400 40px "Liberation Sans"'); await document.fonts.load('800 40px Montserrat', 'ÄÖÜäöüß'); await document.fonts.load('900 40px Montserrat', 'ÄÖÜäöüß');
+await document.fonts.load('400 40px "Liberation Sans"'); await document.fonts.load('800 40px Montserrat', 'ÄÖÜäöüß'); await document.fonts.load('900 40px Montserrat', 'ÄÖÜäöüß'); await document.fonts.load('40px Anton', 'ÄÖÜäöüß').catch(()=>{}); await document.fonts.load('40px JBMono').catch(()=>{});
 await import('/' + params.get('video') + '/video.js');
 window.READY = true;
 </script></body></html>
