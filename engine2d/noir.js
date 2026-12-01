@@ -219,7 +219,7 @@ export function flight(proj, a, b, k, { col = RED, plane = true, curve = 0.25 } 
 }
 
 // ---------- Komposition ----------
-const grainC = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); const id = g.createImageData(256, 256); const r = rng(77); for (let i = 0; i < id.data.length; i += 4) { const v = r() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 16; } g.putImageData(id, 0, 0); return c; })();
+const grainC = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); const id = g.createImageData(256, 256); const r = rng(77); for (let i = 0; i < id.data.length; i += 4) { const v = r() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 9; } g.putImageData(id, 0, 0); return c; })();
 export function compose(T, { zoom = 1, whip = 0, dir = 0, flash = 0 } = {}) {
   octx.fillStyle = '#000'; octx.fillRect(0, 0, W, H);
   const draw = (dx, dy, a) => { octx.globalAlpha = a; octx.save(); octx.translate(W / 2 + dx, H / 2 + dy); octx.scale(zoom, zoom); octx.drawImage(buf, -W / 2, -H / 2); octx.restore(); };

@@ -20,7 +20,8 @@ Referenz: 3 Videos „Every country's most wanted person“ (Kanal mostwanted_wo
   `countryFlag`/`flight`/`cityDot` via d3-geo + world-atlas (ISO-Nummern, z. B. 276 = DE), Texte `txt/popTxt/stamp/locLabel`,
   `caption`, `compose` (Zoom, Whip, Vignette, Korn)).
 - Folge = `videos2d/mXX/video.js`, gerendert über dieselbe Pipeline: `./make3d.sh videos2d/mXX Name` (~4 min).
-  make3d.sh kodiert final mit crf 23 / max 6 Mbit/s (Filmkorn bläht sonst auf >130 MB → Download scheitert).
+  make3d.sh exportiert IMMER 1080×1920 (Wunsch des Nutzers), crf 23 / max 5 Mbit/s → ~50 MB (Filmkorn bläht sonst auf → Download scheitert).
+  Nur neu exportieren: `SKIP_RENDER=1 ./make3d.sh videos2d/mXX Name`.
 - Cover: `window.COVER_SCENE` in video.js + `node engine3d/cover.mjs videos2d/mXX --title "A|B|C" --hl 1 --y 0.04 --font anton`.
 
 ## Folgen
