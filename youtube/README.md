@@ -1,4 +1,4 @@
-# Richard 2.0 – YouTube-Langvideos (16:9, ab ep03 15–20 min)
+# Richard 2.0 – YouTube-Langvideos (16:9, 10–15 min)
 
 Neon-Welt aus dem Richard-Finance-Account (`tiktok-videos`), aber Richard mit Gesicht, Gesten und Lippensync.
 Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Teilen parallel in ~12 min.
@@ -17,7 +17,7 @@ Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Te
 - `render.mjs` – Playwright → ffmpeg. `--stills 1,5,…`, `--from/--to/--out` für Teile, `--sfx-only`.
 
 ## Ablauf neue Folge (`epXX/`)
-1. `script.json` (Kapitel, Zahlen ausgeschrieben, Richard spricht in Ich-Form), ab ep03 Ziel 15–20 min: ~2.600–3.000 Wörter (bei Tempo 1,1 ≈ 16–18 min), 8–10 Kapitel; Kapitel einzeln vertonen (je < ~3.500 Zeichen). Rendern dauert dann ~25 min (4 Teile parallel). Inhaltsdichte wie ep01 beibehalten (mehrere Punkte pro Folge sind gewünscht).
+1. `script.json` (Kapitel, Zahlen ausgeschrieben, Richard spricht in Ich-Form), ~1.500–1.700 Wörter ≈ 10–12 min (bewusst nicht länger – ElevenLabs-Credits). Inhaltsdichte wie ep01 beibehalten (mehrere Punkte pro Folge sind gewünscht).
    - Intro kurz: Hook + „Ich bin Richard“ + Ankündigung in max. ~25 s gesprochen, danach sofort das erste Kapitel.
    - „Keine Steuer-/Finanzberatung“ NICHT sprechen – nur als kurze Einblendung im Intro (ca. 4 s, z. B. kleines Panel unten/oben) und in der Beschreibung.
 2. ElevenLabs: je Kapitel EIN Take (Rob `5euSC8RarC3AHrZ242sr`, `eleven_v4`) → `audio/cN_raw.mp3`; Transkript → `audio/cN_words.json`.

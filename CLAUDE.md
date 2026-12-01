@@ -48,7 +48,7 @@ Täglich ein 9:16-Video (~60 s) im Flat-Chibi-Stil: „Heute ist Richard [Rolle]
 - r12 – Minimalist (Fakt: Diogenes im Fass, wirft der Legende nach seinen Becher weg) → nächste: Rentner
 
 ## YouTube (Langformat, `youtube/`)
-- Stil „Richard 2.0“: Neon-Welt wie Haupt-Account, Richard mit Gesicht/Gesten/Lippensync, 16:9, ab ep03 15–20 min (Skript ~2.600–3.000 Wörter, 8–10 Kapitel). Details + Ablauf: `youtube/README.md`.
+- Stil „Richard 2.0“: Neon-Welt wie Haupt-Account, Richard mit Gesicht/Gesten/Lippensync, 16:9, 10–15 min. Details + Ablauf: `youtube/README.md`.
 - Richard spricht in Ich-Form; je Kapitel EIN ElevenLabs-Take; Caption/Beschreibung immer mit „Keine Steuer-/Finanzberatung“.
 - Intro max. ~25 s gesprochen, dann sofort erstes Kapitel. Hinweis „Keine Steuerberatung“ nur kurz EINBLENDEN, nicht sprechen. Inhaltsdichte wie ep01 lassen (Nutzer: Inhalt war gut).
 - Zu JEDEM Video im Chat mitgeben: klickstarken Titel (+2 Alternativen) und Beschreibung (Teaser + Kapitel + fester Block aus `youtube/beschreibung_vorlage.txt`).
