@@ -1,0 +1,1420 @@
+{
+  "words": [
+    {
+      "text": "Kapitel",
+      "type": "word",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "text": "drei:",
+      "type": "word",
+      "start": 0.48,
+      "end": 0.88
+    },
+    {
+      "text": "Der",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.52
+    },
+    {
+      "text": "Absturz.",
+      "type": "word",
+      "start": 1.68,
+      "end": 2.4
+    },
+    {
+      "text": "Juni",
+      "type": "word",
+      "start": 2.96,
+      "end": 3.28
+    },
+    {
+      "text": "zweitausendzwanzig.",
+      "type": "word",
+      "start": 3.44,
+      "end": 5.12
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 5.2,
+      "end": 5.76
+    },
+    {
+      "text": "muss",
+      "type": "word",
+      "start": 5.8,
+      "end": 6.08
+    },
+    {
+      "text": "endlich",
+      "type": "word",
+      "start": 6.2,
+      "end": 6.56
+    },
+    {
+      "text": "seine",
+      "type": "word",
+      "start": 6.6,
+      "end": 6.8
+    },
+    {
+      "text": "Bilanz",
+      "type": "word",
+      "start": 6.88,
+      "end": 7.2
+    },
+    {
+      "text": "für",
+      "type": "word",
+      "start": 7.28,
+      "end": 7.36
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 7.44,
+      "end": 7.52
+    },
+    {
+      "text": "Jahr",
+      "type": "word",
+      "start": 7.6,
+      "end": 7.76
+    },
+    {
+      "text": "zweitausendneunzehn",
+      "type": "word",
+      "start": 7.84,
+      "end": 8.8
+    },
+    {
+      "text": "vorlegen.",
+      "type": "word",
+      "start": 8.88,
+      "end": 9.76
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "text": "dafür",
+      "type": "word",
+      "start": 9.96,
+      "end": 10.32
+    },
+    {
+      "text": "brauchen",
+      "type": "word",
+      "start": 10.4,
+      "end": 10.72
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 10.8,
+      "end": 10.88
+    },
+    {
+      "text": "Prüfer",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 11.36,
+      "end": 11.44
+    },
+    {
+      "text": "EY",
+      "type": "word",
+      "start": 11.6,
+      "end": 12.16
+    },
+    {
+      "text": "einen",
+      "type": "word",
+      "start": 12.24,
+      "end": 12.4
+    },
+    {
+      "text": "Beweis:",
+      "type": "word",
+      "start": 12.48,
+      "end": 13.12
+    },
+    {
+      "text": "Wo",
+      "type": "word",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 14.32,
+      "end": 14.48
+    },
+    {
+      "text": "Geld?",
+      "type": "word",
+      "start": 14.64,
+      "end": 15.28
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 15.6,
+      "end": 16.16
+    },
+    {
+      "text": "sagt:",
+      "type": "word",
+      "start": 16.2,
+      "end": 16.68
+    },
+    {
+      "text": "Eins",
+      "type": "word",
+      "start": 16.88,
+      "end": 17.04
+    },
+    {
+      "text": "Komma",
+      "type": "word",
+      "start": 17.12,
+      "end": 17.28
+    },
+    {
+      "text": "neun",
+      "type": "word",
+      "start": 17.36,
+      "end": 17.56
+    },
+    {
+      "text": "Milliarden",
+      "type": "word",
+      "start": 17.6,
+      "end": 18.08
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 18.16,
+      "end": 18.48
+    },
+    {
+      "text": "liegen",
+      "type": "word",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 18.88,
+      "end": 18.96
+    },
+    {
+      "text": "Treuhandkonten.",
+      "type": "word",
+      "start": 19.04,
+      "end": 20.24
+    },
+    {
+      "text": "Bei",
+      "type": "word",
+      "start": 20.28,
+      "end": 20.32
+    },
+    {
+      "text": "zwei",
+      "type": "word",
+      "start": 20.4,
+      "end": 20.64
+    },
+    {
+      "text": "Banken",
+      "type": "word",
+      "start": 20.72,
+      "end": 21.12
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 21.2,
+      "end": 21.28
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 21.32,
+      "end": 21.36
+    },
+    {
+      "text": "Philippinen.",
+      "type": "word",
+      "start": 21.44,
+      "end": 22.48
+    },
+    {
+      "text": "Also",
+      "type": "word",
+      "start": 22.56,
+      "end": 22.88
+    },
+    {
+      "text": "fragen",
+      "type": "word",
+      "start": 22.96,
+      "end": 23.28
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 23.36,
+      "end": 23.44
+    },
+    {
+      "text": "Prüfer",
+      "type": "word",
+      "start": 23.52,
+      "end": 23.84
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 23.92,
+      "end": 24
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 24.04,
+      "end": 24.08
+    },
+    {
+      "text": "Banken",
+      "type": "word",
+      "start": 24.16,
+      "end": 24.56
+    },
+    {
+      "text": "nach.",
+      "type": "word",
+      "start": 24.667,
+      "end": 25.28
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 25.36,
+      "end": 25.44
+    },
+    {
+      "text": "Antwort:",
+      "type": "word",
+      "start": 25.56,
+      "end": 26.32
+    },
+    {
+      "text": "Diese",
+      "type": "word",
+      "start": 26.44,
+      "end": 26.56
+    },
+    {
+      "text": "Konten",
+      "type": "word",
+      "start": 26.64,
+      "end": 26.88
+    },
+    {
+      "text": "gibt",
+      "type": "word",
+      "start": 26.96,
+      "end": 27.12
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 27.2,
+      "end": 27.28
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 27.36,
+      "end": 27.44
+    },
+    {
+      "text": "uns",
+      "type": "word",
+      "start": 27.52,
+      "end": 27.6
+    },
+    {
+      "text": "nicht.",
+      "type": "word",
+      "start": 27.68,
+      "end": 28.32
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 28.36,
+      "end": 28.4
+    },
+    {
+      "text": "Bestätigungen,",
+      "type": "word",
+      "start": 28.48,
+      "end": 29.24
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 29.28,
+      "end": 29.36
+    },
+    {
+      "text": "vorgelegt",
+      "type": "word",
+      "start": 29.44,
+      "end": 29.92
+    },
+    {
+      "text": "wurden,",
+      "type": "word",
+      "start": 29.96,
+      "end": 30.4
+    },
+    {
+      "text": "sind",
+      "type": "word",
+      "start": 30.44,
+      "end": 30.64
+    },
+    {
+      "text": "gefälscht.",
+      "type": "word",
+      "start": 30.72,
+      "end": 31.84
+    },
+    {
+      "text": "Am",
+      "type": "word",
+      "start": 31.96,
+      "end": 32.08
+    },
+    {
+      "text": "achtzehnten",
+      "type": "word",
+      "start": 32.16,
+      "end": 32.64
+    },
+    {
+      "text": "Juni",
+      "type": "word",
+      "start": 32.72,
+      "end": 33.04
+    },
+    {
+      "text": "verweigert",
+      "type": "word",
+      "start": 33.12,
+      "end": 33.76
+    },
+    {
+      "text": "EY",
+      "type": "word",
+      "start": 33.84,
+      "end": 34.24
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 34.32,
+      "end": 34.4
+    },
+    {
+      "text": "Unterschrift.",
+      "type": "word",
+      "start": 34.48,
+      "end": 35.36
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 35.44,
+      "end": 35.52
+    },
+    {
+      "text": "Prüfer",
+      "type": "word",
+      "start": 35.56,
+      "end": 35.92
+    },
+    {
+      "text": "sprechen",
+      "type": "word",
+      "start": 36,
+      "end": 36.4
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 36.48,
+      "end": 36.56
+    },
+    {
+      "text": "Hinweisen",
+      "type": "word",
+      "start": 36.64,
+      "end": 37.2
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 37.28,
+      "end": 37.44
+    },
+    {
+      "text": "einen",
+      "type": "word",
+      "start": 37.547,
+      "end": 37.76
+    },
+    {
+      "text": "umfassenden",
+      "type": "word",
+      "start": 37.84,
+      "end": 38.48
+    },
+    {
+      "text": "Betrug.",
+      "type": "word",
+      "start": 38.56,
+      "end": 39.44
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 39.52,
+      "end": 39.6
+    },
+    {
+      "text": "Aktie",
+      "type": "word",
+      "start": 39.72,
+      "end": 40
+    },
+    {
+      "text": "stürzt",
+      "type": "word",
+      "start": 40.16,
+      "end": 40.48
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 40.56,
+      "end": 40.64
+    },
+    {
+      "text": "einem",
+      "type": "word",
+      "start": 40.747,
+      "end": 40.96
+    },
+    {
+      "text": "einzigen",
+      "type": "word",
+      "start": 41,
+      "end": 41.44
+    },
+    {
+      "text": "Tag",
+      "type": "word",
+      "start": 41.52,
+      "end": 41.84
+    },
+    {
+      "text": "um",
+      "type": "word",
+      "start": 41.96,
+      "end": 42.08
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 42.16,
+      "end": 42.48
+    },
+    {
+      "text": "sechzig",
+      "type": "word",
+      "start": 42.52,
+      "end": 42.88
+    },
+    {
+      "text": "Prozent",
+      "type": "word",
+      "start": 42.96,
+      "end": 43.44
+    },
+    {
+      "text": "ab.",
+      "type": "word",
+      "start": 43.52,
+      "end": 44.24
+    },
+    {
+      "text": "Am",
+      "type": "word",
+      "start": 44.36,
+      "end": 44.48
+    },
+    {
+      "text": "selben",
+      "type": "word",
+      "start": 44.56,
+      "end": 44.8
+    },
+    {
+      "text": "Abend",
+      "type": "word",
+      "start": 44.88,
+      "end": 45.2
+    },
+    {
+      "text": "sagt",
+      "type": "word",
+      "start": 45.28,
+      "end": 45.52
+    },
+    {
+      "text": "Markus",
+      "type": "word",
+      "start": 45.6,
+      "end": 45.92
+    },
+    {
+      "text": "Braun",
+      "type": "word",
+      "start": 46,
+      "end": 46.24
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 46.32,
+      "end": 46.4
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 46.48,
+      "end": 46.64
+    },
+    {
+      "text": "Videobotschaft,",
+      "type": "word",
+      "start": 46.72,
+      "end": 47.76
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 47.84,
+      "end": 48.48
+    },
+    {
+      "text": "sei",
+      "type": "word",
+      "start": 48.6,
+      "end": 48.72
+    },
+    {
+      "text": "möglicherweise",
+      "type": "word",
+      "start": 48.8,
+      "end": 49.6
+    },
+    {
+      "text": "selbst",
+      "type": "word",
+      "start": 49.68,
+      "end": 50.08
+    },
+    {
+      "text": "Opfer",
+      "type": "word",
+      "start": 50.16,
+      "end": 50.48
+    },
+    {
+      "text": "eines",
+      "type": "word",
+      "start": 50.56,
+      "end": 50.72
+    },
+    {
+      "text": "Betrugs",
+      "type": "word",
+      "start": 50.8,
+      "end": 51.2
+    },
+    {
+      "text": "geworden.",
+      "type": "word",
+      "start": 51.28,
+      "end": 52.08
+    },
+    {
+      "text": "Am",
+      "type": "word",
+      "start": 52.16,
+      "end": 52.24
+    },
+    {
+      "text": "nächsten",
+      "type": "word",
+      "start": 52.28,
+      "end": 52.56
+    },
+    {
+      "text": "Tag",
+      "type": "word",
+      "start": 52.64,
+      "end": 52.96
+    },
+    {
+      "text": "tritt",
+      "type": "word",
+      "start": 53.12,
+      "end": 53.28
+    },
+    {
+      "text": "er",
+      "type": "word",
+      "start": 53.36,
+      "end": 53.44
+    },
+    {
+      "text": "zurück.",
+      "type": "word",
+      "start": 53.52,
+      "end": 54.24
+    },
+    {
+      "text": "Ein",
+      "type": "word",
+      "start": 54.56,
+      "end": 54.72
+    },
+    {
+      "text": "paar",
+      "type": "word",
+      "start": 54.76,
+      "end": 54.88
+    },
+    {
+      "text": "Tage",
+      "type": "word",
+      "start": 54.96,
+      "end": 55.2
+    },
+    {
+      "text": "später",
+      "type": "word",
+      "start": 55.28,
+      "end": 55.68
+    },
+    {
+      "text": "räumt",
+      "type": "word",
+      "start": 55.76,
+      "end": 56
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 56.08,
+      "end": 56.64
+    },
+    {
+      "text": "ein:",
+      "type": "word",
+      "start": 56.72,
+      "end": 57.12
+    },
+    {
+      "text": "Mit",
+      "type": "word",
+      "start": 57.28,
+      "end": 57.52
+    },
+    {
+      "text": "überwiegender",
+      "type": "word",
+      "start": 57.6,
+      "end": 58.16
+    },
+    {
+      "text": "Wahrscheinlichkeit",
+      "type": "word",
+      "start": 58.2,
+      "end": 59.04
+    },
+    {
+      "text": "existiert",
+      "type": "word",
+      "start": 59.28,
+      "end": 59.68
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 59.8,
+      "end": 59.92
+    },
+    {
+      "text": "Geld",
+      "type": "word",
+      "start": 59.96,
+      "end": 60.16
+    },
+    {
+      "text": "nicht.",
+      "type": "word",
+      "start": 60.24,
+      "end": 60.96
+    },
+    {
+      "text": "Kurz",
+      "type": "word",
+      "start": 61.013,
+      "end": 61.2
+    },
+    {
+      "text": "darauf",
+      "type": "word",
+      "start": 61.24,
+      "end": 61.68
+    },
+    {
+      "text": "wird",
+      "type": "word",
+      "start": 61.72,
+      "end": 61.92
+    },
+    {
+      "text": "Markus",
+      "type": "word",
+      "start": 62.04,
+      "end": 62.24
+    },
+    {
+      "text": "Braun",
+      "type": "word",
+      "start": 62.32,
+      "end": 62.64
+    },
+    {
+      "text": "festgenommen.",
+      "type": "word",
+      "start": 62.72,
+      "end": 63.64
+    },
+    {
+      "text": "Am",
+      "type": "word",
+      "start": 63.92,
+      "end": 64.08
+    },
+    {
+      "text": "fünfundzwanzigsten",
+      "type": "word",
+      "start": 64.16,
+      "end": 65.04
+    },
+    {
+      "text": "Juni",
+      "type": "word",
+      "start": 65.12,
+      "end": 65.44
+    },
+    {
+      "text": "meldet",
+      "type": "word",
+      "start": 65.6,
+      "end": 65.84
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 65.92,
+      "end": 66.56
+    },
+    {
+      "text": "Insolvenz",
+      "type": "word",
+      "start": 66.64,
+      "end": 67.2
+    },
+    {
+      "text": "an.",
+      "type": "word",
+      "start": 67.28,
+      "end": 67.68
+    },
+    {
+      "text": "Zum",
+      "type": "word",
+      "start": 67.92,
+      "end": 68.16
+    },
+    {
+      "text": "ersten",
+      "type": "word",
+      "start": 68.24,
+      "end": 68.56
+    },
+    {
+      "text": "Mal",
+      "type": "word",
+      "start": 68.64,
+      "end": 68.88
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 68.92,
+      "end": 68.96
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 69.04,
+      "end": 69.12
+    },
+    {
+      "text": "Geschichte",
+      "type": "word",
+      "start": 69.16,
+      "end": 69.52
+    },
+    {
+      "text": "des",
+      "type": "word",
+      "start": 69.6,
+      "end": 69.76
+    },
+    {
+      "text": "DAX",
+      "type": "word",
+      "start": 69.8,
+      "end": 70.16
+    },
+    {
+      "text": "geht",
+      "type": "word",
+      "start": 70.24,
+      "end": 70.4
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 70.48,
+      "end": 70.64
+    },
+    {
+      "text": "Mitglied",
+      "type": "word",
+      "start": 70.76,
+      "end": 71.12
+    },
+    {
+      "text": "pleite.",
+      "type": "word",
+      "start": 71.2,
+      "end": 71.88
+    },
+    {
+      "text": "Innerhalb",
+      "type": "word",
+      "start": 72.16,
+      "end": 72.56
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 72.68,
+      "end": 72.8
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 72.88,
+      "end": 73.12
+    },
+    {
+      "text": "Woche",
+      "type": "word",
+      "start": 73.2,
+      "end": 73.44
+    },
+    {
+      "text": "verliert",
+      "type": "word",
+      "start": 73.52,
+      "end": 73.84
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 73.92,
+      "end": 74
+    },
+    {
+      "text": "Aktie",
+      "type": "word",
+      "start": 74.12,
+      "end": 74.4
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 74.56,
+      "end": 74.88
+    },
+    {
+      "text": "fünfundneunzig",
+      "type": "word",
+      "start": 74.96,
+      "end": 75.68
+    },
+    {
+      "text": "Prozent.",
+      "type": "word",
+      "start": 75.84,
+      "end": 76.72
+    },
+    {
+      "text": "Von",
+      "type": "word",
+      "start": 76.76,
+      "end": 76.88
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 76.96,
+      "end": 77.2
+    },
+    {
+      "text": "hundert",
+      "type": "word",
+      "start": 77.28,
+      "end": 77.52
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 77.68,
+      "end": 78
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 78.32,
+      "end": 78.48
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 78.6,
+      "end": 78.72
+    },
+    {
+      "text": "paar",
+      "type": "word",
+      "start": 78.8,
+      "end": 78.96
+    },
+    {
+      "text": "Euro.",
+      "type": "word",
+      "start": 79.04,
+      "end": 79.92
+    },
+    {
+      "text": "Zehntausende",
+      "type": "word",
+      "start": 79.96,
+      "end": 80.72
+    },
+    {
+      "text": "Kleinanleger",
+      "type": "word",
+      "start": 80.8,
+      "end": 81.52
+    },
+    {
+      "text": "verlieren",
+      "type": "word",
+      "start": 81.6,
+      "end": 82.08
+    },
+    {
+      "text": "ihr",
+      "type": "word",
+      "start": 82.12,
+      "end": 82.24
+    },
+    {
+      "text": "Geld.",
+      "type": "word",
+      "start": 82.32,
+      "end": 83.04
+    },
+    {
+      "text": "Banken,",
+      "type": "word",
+      "start": 83.2,
+      "end": 83.56
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 83.6,
+      "end": 83.76
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 83.92,
+      "end": 84.32
+    },
+    {
+      "text": "Kredite",
+      "type": "word",
+      "start": 84.36,
+      "end": 84.72
+    },
+    {
+      "text": "gegeben",
+      "type": "word",
+      "start": 84.8,
+      "end": 85.12
+    },
+    {
+      "text": "haben,",
+      "type": "word",
+      "start": 85.2,
+      "end": 85.64
+    },
+    {
+      "text": "sehen",
+      "type": "word",
+      "start": 85.68,
+      "end": 85.92
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 86.04,
+      "end": 86.16
+    },
+    {
+      "text": "nie",
+      "type": "word",
+      "start": 86.24,
+      "end": 86.48
+    },
+    {
+      "text": "wieder.",
+      "type": "word",
+      "start": 86.587,
+      "end": 87.28
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 87.32,
+      "end": 87.36
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 87.44,
+      "end": 87.52
+    },
+    {
+      "text": "Unglaublichste:",
+      "type": "word",
+      "start": 87.6,
+      "end": 88.64
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 88.72,
+      "end": 88.8
+    },
+    {
+      "text": "philippinische",
+      "type": "word",
+      "start": 88.88,
+      "end": 89.52
+    },
+    {
+      "text": "Zentralbank",
+      "type": "word",
+      "start": 89.6,
+      "end": 90.24
+    },
+    {
+      "text": "sagt,",
+      "type": "word",
+      "start": 90.32,
+      "end": 90.8
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 90.92,
+      "end": 91.04
+    },
+    {
+      "text": "Geld",
+      "type": "word",
+      "start": 91.12,
+      "end": 91.36
+    },
+    {
+      "text": "sei",
+      "type": "word",
+      "start": 91.44,
+      "end": 91.68
+    },
+    {
+      "text": "nie",
+      "type": "word",
+      "start": 91.76,
+      "end": 91.92
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 92,
+      "end": 92.08
+    },
+    {
+      "text": "ihr",
+      "type": "word",
+      "start": 92.12,
+      "end": 92.24
+    },
+    {
+      "text": "Land",
+      "type": "word",
+      "start": 92.32,
+      "end": 92.48
+    },
+    {
+      "text": "geflossen.",
+      "type": "word",
+      "start": 92.56,
+      "end": 93.52
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 93.6,
+      "end": 93.68
+    },
+    {
+      "text": "Anklage",
+      "type": "word",
+      "start": 93.76,
+      "end": 94.16
+    },
+    {
+      "text": "geht",
+      "type": "word",
+      "start": 94.24,
+      "end": 94.4
+    },
+    {
+      "text": "später",
+      "type": "word",
+      "start": 94.48,
+      "end": 94.8
+    },
+    {
+      "text": "davon",
+      "type": "word",
+      "start": 94.853,
+      "end": 95.12
+    },
+    {
+      "text": "aus,",
+      "type": "word",
+      "start": 95.2,
+      "end": 95.48
+    },
+    {
+      "text": "dass",
+      "type": "word",
+      "start": 95.52,
+      "end": 95.68
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 95.76,
+      "end": 95.84
+    },
+    {
+      "text": "großer",
+      "type": "word",
+      "start": 95.92,
+      "end": 96.32
+    },
+    {
+      "text": "Teil",
+      "type": "word",
+      "start": 96.4,
+      "end": 96.56
+    },
+    {
+      "text": "des",
+      "type": "word",
+      "start": 96.64,
+      "end": 96.72
+    },
+    {
+      "text": "Geschäfts",
+      "type": "word",
+      "start": 96.76,
+      "end": 97.2
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 97.28,
+      "end": 97.36
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 97.44,
+      "end": 97.52
+    },
+    {
+      "text": "Drittpartnern",
+      "type": "word",
+      "start": 97.573,
+      "end": 98.4
+    },
+    {
+      "text": "schlicht",
+      "type": "word",
+      "start": 98.44,
+      "end": 98.72
+    },
+    {
+      "text": "erfunden",
+      "type": "word",
+      "start": 98.8,
+      "end": 99.36
+    },
+    {
+      "text": "war.",
+      "type": "word",
+      "start": 99.64,
+      "end": 99.973
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 100.027,
+      "end": 100.08
+    },
+    {
+      "text": "Milliarden",
+      "type": "word",
+      "start": 100.16,
+      "end": 100.64
+    },
+    {
+      "text": "sind",
+      "type": "word",
+      "start": 100.72,
+      "end": 100.88
+    },
+    {
+      "text": "also",
+      "type": "word",
+      "start": 100.96,
+      "end": 101.28
+    },
+    {
+      "text": "nicht",
+      "type": "word",
+      "start": 101.36,
+      "end": 101.52
+    },
+    {
+      "text": "verschwunden.",
+      "type": "word",
+      "start": 101.64,
+      "end": 102.64
+    },
+    {
+      "text": "Es",
+      "type": "word",
+      "start": 102.72,
+      "end": 102.8
+    },
+    {
+      "text": "gab",
+      "type": "word",
+      "start": 102.88,
+      "end": 103.04
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 103.12,
+      "end": 103.2
+    },
+    {
+      "text": "wohl",
+      "type": "word",
+      "start": 103.28,
+      "end": 103.44
+    },
+    {
+      "text": "nie.",
+      "type": "word",
+      "start": 103.52,
+      "end": 104
+    }
+  ]
+}

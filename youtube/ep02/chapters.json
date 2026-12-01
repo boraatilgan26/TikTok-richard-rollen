@@ -1,0 +1,51 @@
+[
+ {
+  "id": "c0",
+  "name": "Intro",
+  "card": 0.0,
+  "start": 0.4,
+  "end": 24.697
+ },
+ {
+  "id": "c1",
+  "name": "Kapitel 1: Der Aufstieg",
+  "card": 24.697,
+  "start": 26.097,
+  "end": 138.316
+ },
+ {
+  "id": "c2",
+  "name": "Kapitel 2: Die Warnsignale",
+  "card": 138.316,
+  "start": 139.716,
+  "end": 252.812
+ },
+ {
+  "id": "c3",
+  "name": "Kapitel 3: Der Absturz",
+  "card": 252.812,
+  "start": 254.212,
+  "end": 348.69
+ },
+ {
+  "id": "c4",
+  "name": "Kapitel 4: Der Mann, der verschwand",
+  "card": 348.69,
+  "start": 350.09,
+  "end": 432.716
+ },
+ {
+  "id": "c5",
+  "name": "Kapitel 5: Die Abrechnung",
+  "card": 432.716,
+  "start": 434.116,
+  "end": 535.065
+ },
+ {
+  "id": "c6",
+  "name": "Was du daraus lernst",
+  "card": 535.065,
+  "start": 536.465,
+  "end": 624.03
+ }
+]

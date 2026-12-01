@@ -219,3 +219,54 @@ export function etfJar(cx, fy, s = 1, fill = 0.5, color = GOLD, t = 0) {
   neon([[[-80, -230], [-80, 0], [80, 0], [80, -230]], [[-95, -230], [95, -230]]], color, 5);
   x.restore();
 }
+
+export function jet(cx, cy, s = 1, color = WHITE) {
+  x.save(); x.translate(cx, cy); x.scale(s, s);
+  x.fillStyle = 'rgba(10,10,16,0.9)'; x.beginPath(); x.ellipse(0, 0, 230, 34, 0, 0, Math.PI * 2); x.fill();
+  neon([[[-230, 0], [-200, -26], [170, -30], [230, -6], [200, 22], [-200, 26], [-230, 0]], [[-40, -10], [40, -110], [80, -110], [40, -10]], [[-40, 14], [20, 90], [55, 90], [30, 14]], [[-200, -24], [-240, -90], [-210, -90], [-170, -28]]], color, 5);
+  for (let i = 0; i < 6; i++) { x.fillStyle = 'rgba(245,200,75,0.6)'; x.beginPath(); x.arc(-120 + i * 40, -6, 7, 0, Math.PI * 2); x.fill(); }
+  x.restore();
+}
+export function wanted(cx, cy, s = 1, name = '', color = RED) {
+  x.save(); x.translate(cx, cy); x.scale(s, s);
+  x.beginPath(); x.roundRect(-150, -200, 300, 400, 10); x.fillStyle = 'rgba(30,6,6,0.92)'; x.fill();
+  neon([[[-150, -200], [150, -200], [150, 200], [-150, 200], [-150, -200]]], color, 5);
+  text('GESUCHT', 0, -150, { size: 50, color, weight: 900, glow: 0.4, spacing: 6 });
+  x.beginPath(); x.roundRect(-90, -110, 180, 190, 8); x.fillStyle = 'rgba(0,0,0,0.6)'; x.fill(); x.strokeStyle = 'rgba(255,255,255,0.4)'; x.lineWidth = 3; x.stroke();
+  x.fillStyle = 'rgba(200,200,210,0.55)'; x.beginPath(); x.arc(0, -40, 46, 0, Math.PI * 2); x.fill(); x.beginPath(); x.ellipse(0, 70, 76, 50, 0, Math.PI, 0); x.fill();
+  text('?', 0, -38, { size: 60, color: '#222', weight: 900, glow: 0 });
+  if (name) text(name, 0, 130, { size: 34, color: WHITE, weight: 900, glow: 0.1 });
+  text("EUROPE'S MOST WANTED", 0, 172, { size: 18, color, weight: 800, glow: 0.1, spacing: 2 });
+  x.restore();
+}
+export function terminal(cx, cy, s = 1, color = GOLD) {
+  x.save(); x.translate(cx, cy); x.scale(s, s);
+  x.beginPath(); x.roundRect(-70, -120, 140, 240, 18); x.fillStyle = 'rgba(10,10,14,0.92)'; x.fill();
+  neon([[[-70, -120], [70, -120], [70, 120], [-70, 120], [-70, -120]], [[-50, -100], [50, -100], [50, -30], [-50, -30], [-50, -100]]], color, 4);
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) neonCircle(-36 + c * 36, 10 + r * 34, 10, color, 3, 0.7);
+  text('€', 0, -64, { size: 40, color, weight: 900, glow: 0.4 });
+  x.restore();
+}
+export function payCard(cx, cy, s = 1, color = BLUE, rot = 0) {
+  x.save(); x.translate(cx, cy); x.rotate(rot); x.scale(s, s);
+  x.beginPath(); x.roundRect(-110, -70, 220, 140, 14); x.fillStyle = 'rgba(20,30,60,0.9)'; x.fill();
+  neon([[[-110, -70], [110, -70], [110, 70], [-110, 70], [-110, -70]], [[-80, 30], [20, 30]]], color, 4);
+  x.fillStyle = GOLD; x.beginPath(); x.roundRect(-80, -30, 46, 34, 6); x.fill();
+  x.restore();
+}
+export function newspaper(cx, cy, s = 1, title = 'FINANCIAL TIMES', headline = '', color = '#F2C9A0') {
+  x.save(); x.translate(cx, cy); x.scale(s, s);
+  x.beginPath(); x.roundRect(-170, -220, 340, 440, 6); x.fillStyle = 'rgba(40,30,22,0.95)'; x.fill();
+  neon([[[-170, -220], [170, -220], [170, 220], [-170, 220], [-170, -220]], [[-150, -150], [150, -150]]], color, 4);
+  text(title, 0, -185, { size: 28, color, weight: 900, glow: 0.2, spacing: 2 });
+  if (headline) headline.split('|').forEach((l, i) => text(l, 0, -110 + i * 44, { size: 34, color: WHITE, weight: 900, glow: 0.1 }));
+  for (let i = 0; i < 6; i++) neon([[[-140, 20 + i * 30], [i % 3 === 2 ? 40 : 140, 20 + i * 30]]], 'rgba(255,255,255,0.35)', 4, 1, 0);
+  x.restore();
+}
+export function moscow(cx, fy, s = 1, color = RED) {
+  x.save(); x.translate(cx, fy); x.scale(s, s);
+  const dome = (dx, h, w) => neon([[[dx - w, 0], [dx - w, -h], [dx + w, -h], [dx + w, 0]], [[dx - w * 1.1, -h], [dx - w * 1.2, -h - w * 0.9], [dx, -h - w * 2.2], [dx + w * 1.2, -h - w * 0.9], [dx + w * 1.1, -h]], [[dx, -h - w * 2.2], [dx, -h - w * 2.8]]], color, 4);
+  dome(-160, 120, 34); dome(-60, 200, 46); dome(60, 160, 40); dome(160, 110, 30);
+  neon([[[-260, 0], [260, 0]]], color, 4);
+  x.restore();
+}

@@ -53,4 +53,5 @@ Täglich ein 9:16-Video (~60 s) im Flat-Chibi-Stil: „Heute ist Richard [Rolle]
 - Intro max. ~25 s gesprochen, dann sofort erstes Kapitel. Hinweis „Keine Steuerberatung“ nur kurz EINBLENDEN, nicht sprechen. Inhaltsdichte wie ep01 lassen (Nutzer: Inhalt war gut).
 - Zu JEDEM Video im Chat mitgeben: klickstarken Titel (+2 Alternativen) und Beschreibung (Teaser + Kapitel + fester Block aus `youtube/beschreibung_vorlage.txt`).
 - ep01 (28.11.2026) – Warum zahlen Millionäre weniger Steuern als du? → nächste Folge: Wirecard (1,9 Mrd.).
-- Rhythmus: alle 4 Tage ein Video um 16 Uhr (geplante Aufgabe täglich 13:17, überspringt, solange die letzte Folge < 4 Tage alt ist).
+- ep02 (01.12.2026) – Wirecard: Wie 1,9 Milliarden verschwanden → nächste Folge: Familienstiftung.
+- Rhythmus (ab 01.12.2026): alle 3 Tage ein Video um 16 Uhr (geplante Aufgabe täglich 13:17, überspringt, solange die letzte Folge < 3 Tage alt ist).

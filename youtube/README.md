@@ -30,7 +30,8 @@ Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Te
 
 ## Folgen
 - ep01 (28.11.2026) – Warum zahlen Millionäre weniger Steuern als du? (Holding, Lombardkredit, Schenkung alle 10 J., Verschonung Betriebsvermögen + BVerfG 13.10.2026) → nächste: Wirecard
+- ep02 (01.12.2026) – Wirecard: Wie 1,9 Milliarden verschwanden (Aufstieg, Warnsignale, Absturz, Marsalek, Prozess/Urteil offen, 5 Warnsignale) → nächste: Familienstiftung (Vermögen über Generationen schützen)
 
 ## Zeitplan
-- Geplante Aufgabe täglich 13:17 (Berlin): prüft das Datum der letzten Folge oben; erst wenn ≥ 4 Tage vergangen sind, entsteht die nächste Folge (fertig bis 16 Uhr). Sonst sofort beenden.
-- Nach jeder Folge hier unter „Folgen“ mit Datum eintragen (das Datum steuert den 4-Tage-Rhythmus) und „nächste:“ festlegen.
+- Geplante Aufgabe täglich 13:17 (Berlin): prüft das Datum der letzten Folge oben; erst wenn ≥ 3 Tage vergangen sind (seit 01.12.2026; vorher 4), entsteht die nächste Folge (fertig bis 16 Uhr). Sonst sofort beenden.
+- Nach jeder Folge hier unter „Folgen“ mit Datum eintragen (das Datum steuert den 3-Tage-Rhythmus) und „nächste:“ festlegen.

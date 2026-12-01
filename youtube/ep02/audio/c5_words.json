@@ -1,0 +1,1354 @@
+{
+  "words": [
+    {
+      "text": "Kapitel",
+      "type": "word",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "text": "fünf:",
+      "type": "word",
+      "start": 0.48,
+      "end": 0.96
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "Abrechnung.",
+      "type": "word",
+      "start": 1.68,
+      "end": 2.4
+    },
+    {
+      "text": "Seit",
+      "type": "word",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "Dezember",
+      "type": "word",
+      "start": 3.36,
+      "end": 3.84
+    },
+    {
+      "text": "zweitausendzweiundzwanzig",
+      "type": "word",
+      "start": 3.92,
+      "end": 5.28
+    },
+    {
+      "text": "läuft",
+      "type": "word",
+      "start": 5.52,
+      "end": 5.76
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "text": "München",
+      "type": "word",
+      "start": 6,
+      "end": 6.32
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "Prozess.",
+      "type": "word",
+      "start": 6.56,
+      "end": 7.36
+    },
+    {
+      "text": "Einer",
+      "type": "word",
+      "start": 7.6,
+      "end": 7.84
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 7.92,
+      "end": 8
+    },
+    {
+      "text": "größten",
+      "type": "word",
+      "start": 8.08,
+      "end": 8.56
+    },
+    {
+      "text": "Wirtschaftsprozesse",
+      "type": "word",
+      "start": 8.64,
+      "end": 9.6
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 9.68,
+      "end": 9.76
+    },
+    {
+      "text": "deutschen",
+      "type": "word",
+      "start": 9.84,
+      "end": 10.16
+    },
+    {
+      "text": "Nachkriegsgeschichte.",
+      "type": "word",
+      "start": 10.24,
+      "end": 11.28
+    },
+    {
+      "text": "Verhandelt",
+      "type": "word",
+      "start": 11.68,
+      "end": 12.24
+    },
+    {
+      "text": "wird",
+      "type": "word",
+      "start": 12.32,
+      "end": 12.48
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "text": "einem",
+      "type": "word",
+      "start": 12.72,
+      "end": 12.88
+    },
+    {
+      "text": "besonders",
+      "type": "word",
+      "start": 12.96,
+      "end": 13.44
+    },
+    {
+      "text": "gesicherten",
+      "type": "word",
+      "start": 13.52,
+      "end": 14
+    },
+    {
+      "text": "Saal",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.48
+    },
+    {
+      "text": "neben",
+      "type": "word",
+      "start": 14.64,
+      "end": 14.88
+    },
+    {
+      "text": "dem",
+      "type": "word",
+      "start": 14.96,
+      "end": 15.04
+    },
+    {
+      "text": "Gefängnis",
+      "type": "word",
+      "start": 15.12,
+      "end": 15.52
+    },
+    {
+      "text": "Stadelheim.",
+      "type": "word",
+      "start": 15.6,
+      "end": 16.32
+    },
+    {
+      "text": "Über",
+      "type": "word",
+      "start": 16.72,
+      "end": 17.04
+    },
+    {
+      "text": "hundert",
+      "type": "word",
+      "start": 17.2,
+      "end": 17.52
+    },
+    {
+      "text": "Verhandlungstage.",
+      "type": "word",
+      "start": 17.68,
+      "end": 18.88
+    },
+    {
+      "text": "Angeklagt",
+      "type": "word",
+      "start": 19.12,
+      "end": 19.76
+    },
+    {
+      "text": "sind",
+      "type": "word",
+      "start": 19.8,
+      "end": 20
+    },
+    {
+      "text": "Markus",
+      "type": "word",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "text": "Braun",
+      "type": "word",
+      "start": 20.56,
+      "end": 20.96
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 21.12,
+      "end": 21.28
+    },
+    {
+      "text": "zwei",
+      "type": "word",
+      "start": 21.44,
+      "end": 21.68
+    },
+    {
+      "text": "weitere",
+      "type": "word",
+      "start": 21.76,
+      "end": 22.16
+    },
+    {
+      "text": "frühere",
+      "type": "word",
+      "start": 22.24,
+      "end": 22.64
+    },
+    {
+      "text": "Manager.",
+      "type": "word",
+      "start": 22.72,
+      "end": 23.4
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 23.6,
+      "end": 23.68
+    },
+    {
+      "text": "Vorwürfe:",
+      "type": "word",
+      "start": 23.76,
+      "end": 24.4
+    },
+    {
+      "text": "gewerbsmäßiger",
+      "type": "word",
+      "start": 24.8,
+      "end": 25.6
+    },
+    {
+      "text": "Bandenbetrug,",
+      "type": "word",
+      "start": 25.68,
+      "end": 26.8
+    },
+    {
+      "text": "Untreue,",
+      "type": "word",
+      "start": 26.96,
+      "end": 27.68
+    },
+    {
+      "text": "Bilanzfälschung",
+      "type": "word",
+      "start": 27.733,
+      "end": 28.56
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 28.72,
+      "end": 28.88
+    },
+    {
+      "text": "Marktmanipulation.",
+      "type": "word",
+      "start": 29.04,
+      "end": 30.4
+    },
+    {
+      "text": "Laut",
+      "type": "word",
+      "start": 30.64,
+      "end": 30.8
+    },
+    {
+      "text": "Anklage",
+      "type": "word",
+      "start": 30.88,
+      "end": 31.44
+    },
+    {
+      "text": "sollen",
+      "type": "word",
+      "start": 31.52,
+      "end": 31.76
+    },
+    {
+      "text": "Banken",
+      "type": "word",
+      "start": 31.92,
+      "end": 32.32
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 32.4,
+      "end": 32.48
+    },
+    {
+      "text": "Investoren",
+      "type": "word",
+      "start": 32.56,
+      "end": 33.28
+    },
+    {
+      "text": "um",
+      "type": "word",
+      "start": 33.36,
+      "end": 33.52
+    },
+    {
+      "text": "gut",
+      "type": "word",
+      "start": 33.6,
+      "end": 33.76
+    },
+    {
+      "text": "drei",
+      "type": "word",
+      "start": 33.92,
+      "end": 34.16
+    },
+    {
+      "text": "Milliarden",
+      "type": "word",
+      "start": 34.32,
+      "end": 34.88
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 35.04,
+      "end": 35.28
+    },
+    {
+      "text": "betrogen",
+      "type": "word",
+      "start": 35.36,
+      "end": 35.76
+    },
+    {
+      "text": "worden",
+      "type": "word",
+      "start": 35.84,
+      "end": 36.08
+    },
+    {
+      "text": "sein.",
+      "type": "word",
+      "start": 36.16,
+      "end": 36.68
+    },
+    {
+      "text": "Einer",
+      "type": "word",
+      "start": 36.96,
+      "end": 37.2
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 37.24,
+      "end": 37.28
+    },
+    {
+      "text": "Mitangeklagten,",
+      "type": "word",
+      "start": 37.36,
+      "end": 38.56
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 38.64,
+      "end": 38.72
+    },
+    {
+      "text": "frühere",
+      "type": "word",
+      "start": 38.8,
+      "end": 39.2
+    },
+    {
+      "text": "Statthalter",
+      "type": "word",
+      "start": 39.28,
+      "end": 39.84
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 39.92,
+      "end": 40
+    },
+    {
+      "text": "Wirecard",
+      "type": "word",
+      "start": 40.08,
+      "end": 40.64
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 40.68,
+      "end": 40.72
+    },
+    {
+      "text": "Dubai,",
+      "type": "word",
+      "start": 40.8,
+      "end": 41.44
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 41.52,
+      "end": 41.6
+    },
+    {
+      "text": "gestanden.",
+      "type": "word",
+      "start": 41.68,
+      "end": 42.32
+    },
+    {
+      "text": "Er",
+      "type": "word",
+      "start": 42.72,
+      "end": 42.88
+    },
+    {
+      "text": "sagt,",
+      "type": "word",
+      "start": 42.96,
+      "end": 43.44
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 43.48,
+      "end": 43.52
+    },
+    {
+      "text": "Geschäfte",
+      "type": "word",
+      "start": 43.6,
+      "end": 44.08
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 44.16,
+      "end": 44.24
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 44.28,
+      "end": 44.32
+    },
+    {
+      "text": "Drittpartnern",
+      "type": "word",
+      "start": 44.4,
+      "end": 45.12
+    },
+    {
+      "text": "seien",
+      "type": "word",
+      "start": 45.2,
+      "end": 45.44
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 45.52,
+      "end": 45.76
+    },
+    {
+      "text": "Jahre",
+      "type": "word",
+      "start": 45.84,
+      "end": 46.24
+    },
+    {
+      "text": "gefälscht",
+      "type": "word",
+      "start": 46.32,
+      "end": 46.8
+    },
+    {
+      "text": "worden.",
+      "type": "word",
+      "start": 46.88,
+      "end": 47.2
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 47.6,
+      "end": 47.92
+    },
+    {
+      "text": "er",
+      "type": "word",
+      "start": 48.08,
+      "end": 48.16
+    },
+    {
+      "text": "belastet",
+      "type": "word",
+      "start": 48.24,
+      "end": 48.72
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 48.76,
+      "end": 48.8
+    },
+    {
+      "text": "anderen.",
+      "type": "word",
+      "start": 48.88,
+      "end": 49.64
+    },
+    {
+      "text": "Markus",
+      "type": "word",
+      "start": 49.92,
+      "end": 50.24
+    },
+    {
+      "text": "Braun",
+      "type": "word",
+      "start": 50.32,
+      "end": 50.64
+    },
+    {
+      "text": "bestreitet",
+      "type": "word",
+      "start": 50.72,
+      "end": 51.36
+    },
+    {
+      "text": "alle",
+      "type": "word",
+      "start": 51.44,
+      "end": 51.6
+    },
+    {
+      "text": "Vorwürfe.",
+      "type": "word",
+      "start": 51.68,
+      "end": 52.4
+    },
+    {
+      "text": "Er",
+      "type": "word",
+      "start": 52.56,
+      "end": 52.72
+    },
+    {
+      "text": "sagt,",
+      "type": "word",
+      "start": 52.8,
+      "end": 53.28
+    },
+    {
+      "text": "er",
+      "type": "word",
+      "start": 53.36,
+      "end": 53.44
+    },
+    {
+      "text": "sei",
+      "type": "word",
+      "start": 53.52,
+      "end": 53.6
+    },
+    {
+      "text": "selbst",
+      "type": "word",
+      "start": 53.68,
+      "end": 54
+    },
+    {
+      "text": "getäuscht",
+      "type": "word",
+      "start": 54.12,
+      "end": 54.48
+    },
+    {
+      "text": "worden.",
+      "type": "word",
+      "start": 54.6,
+      "end": 54.88
+    },
+    {
+      "text": "Von",
+      "type": "word",
+      "start": 55.28,
+      "end": 55.44
+    },
+    {
+      "text": "anderen,",
+      "type": "word",
+      "start": 55.52,
+      "end": 56.16
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 56.2,
+      "end": 56.24
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 56.32,
+      "end": 56.4
+    },
+    {
+      "text": "Geld",
+      "type": "word",
+      "start": 56.48,
+      "end": 56.72
+    },
+    {
+      "text": "beiseitegeschafft",
+      "type": "word",
+      "start": 56.8,
+      "end": 57.6
+    },
+    {
+      "text": "hätten.",
+      "type": "word",
+      "start": 57.68,
+      "end": 58.2
+    },
+    {
+      "text": "Braun",
+      "type": "word",
+      "start": 58.48,
+      "end": 58.8
+    },
+    {
+      "text": "sitzt",
+      "type": "word",
+      "start": 58.84,
+      "end": 59.12
+    },
+    {
+      "text": "seit",
+      "type": "word",
+      "start": 59.16,
+      "end": 59.36
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 59.44,
+      "end": 59.6
+    },
+    {
+      "text": "fünf",
+      "type": "word",
+      "start": 59.76,
+      "end": 60
+    },
+    {
+      "text": "Jahren",
+      "type": "word",
+      "start": 60.08,
+      "end": 60.4
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 60.48,
+      "end": 60.56
+    },
+    {
+      "text": "Untersuchungshaft.",
+      "type": "word",
+      "start": 60.64,
+      "end": 61.8
+    },
+    {
+      "text": "Ein",
+      "type": "word",
+      "start": 62,
+      "end": 62.16
+    },
+    {
+      "text": "Urteil",
+      "type": "word",
+      "start": 62.24,
+      "end": 62.64
+    },
+    {
+      "text": "gibt",
+      "type": "word",
+      "start": 62.72,
+      "end": 62.88
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 62.96,
+      "end": 63.04
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 63.12,
+      "end": 63.2
+    },
+    {
+      "text": "nicht.",
+      "type": "word",
+      "start": 63.28,
+      "end": 63.76
+    },
+    {
+      "text": "Es",
+      "type": "word",
+      "start": 63.92,
+      "end": 64.08
+    },
+    {
+      "text": "könnte",
+      "type": "word",
+      "start": 64.16,
+      "end": 64.4
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 64.48,
+      "end": 64.56
+    },
+    {
+      "text": "vor",
+      "type": "word",
+      "start": 64.64,
+      "end": 64.8
+    },
+    {
+      "text": "Weihnachten",
+      "type": "word",
+      "start": 64.88,
+      "end": 65.36
+    },
+    {
+      "text": "fallen.",
+      "type": "word",
+      "start": 65.44,
+      "end": 65.84
+    },
+    {
+      "text": "Bis",
+      "type": "word",
+      "start": 66.24,
+      "end": 66.4
+    },
+    {
+      "text": "dahin",
+      "type": "word",
+      "start": 66.48,
+      "end": 66.88
+    },
+    {
+      "text": "gilt",
+      "type": "word",
+      "start": 66.96,
+      "end": 67.12
+    },
+    {
+      "text": "für",
+      "type": "word",
+      "start": 67.24,
+      "end": 67.36
+    },
+    {
+      "text": "alle",
+      "type": "word",
+      "start": 67.48,
+      "end": 67.6
+    },
+    {
+      "text": "Angeklagten",
+      "type": "word",
+      "start": 67.68,
+      "end": 68.48
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 68.56,
+      "end": 68.64
+    },
+    {
+      "text": "Unschuldsvermutung.",
+      "type": "word",
+      "start": 68.8,
+      "end": 70.04
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 70.32,
+      "end": 70.56
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 70.64,
+      "end": 70.8
+    },
+    {
+      "text": "Staat?",
+      "type": "word",
+      "start": 70.88,
+      "end": 71.48
+    },
+    {
+      "text": "Hat",
+      "type": "word",
+      "start": 71.68,
+      "end": 71.84
+    },
+    {
+      "text": "seine",
+      "type": "word",
+      "start": 71.88,
+      "end": 72.08
+    },
+    {
+      "text": "eigenen",
+      "type": "word",
+      "start": 72.16,
+      "end": 72.56
+    },
+    {
+      "text": "Konsequenzen",
+      "type": "word",
+      "start": 72.64,
+      "end": 73.28
+    },
+    {
+      "text": "gezogen.",
+      "type": "word",
+      "start": 73.36,
+      "end": 73.96
+    },
+    {
+      "text": "Der",
+      "type": "word",
+      "start": 74.16,
+      "end": 74.32
+    },
+    {
+      "text": "Chef",
+      "type": "word",
+      "start": 74.4,
+      "end": 74.64
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 74.72,
+      "end": 74.8
+    },
+    {
+      "text": "BaFin",
+      "type": "word",
+      "start": 74.88,
+      "end": 75.36
+    },
+    {
+      "text": "musste",
+      "type": "word",
+      "start": 75.44,
+      "end": 75.68
+    },
+    {
+      "text": "gehen.",
+      "type": "word",
+      "start": 75.76,
+      "end": 76.4
+    },
+    {
+      "text": "Ein",
+      "type": "word",
+      "start": 76.48,
+      "end": 76.64
+    },
+    {
+      "text": "Untersuchungsausschuss",
+      "type": "word",
+      "start": 76.72,
+      "end": 77.76
+    },
+    {
+      "text": "im",
+      "type": "word",
+      "start": 77.84,
+      "end": 77.92
+    },
+    {
+      "text": "Bundestag",
+      "type": "word",
+      "start": 78,
+      "end": 78.64
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 78.72,
+      "end": 78.8
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 78.88,
+      "end": 78.96
+    },
+    {
+      "text": "Versagen",
+      "type": "word",
+      "start": 79.04,
+      "end": 79.52
+    },
+    {
+      "text": "aufgearbeitet.",
+      "type": "word",
+      "start": 79.6,
+      "end": 80.88
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 80.96,
+      "end": 81.04
+    },
+    {
+      "text": "Prüfgesellschaft",
+      "type": "word",
+      "start": 81.12,
+      "end": 81.92
+    },
+    {
+      "text": "EY",
+      "type": "word",
+      "start": 82,
+      "end": 82.72
+    },
+    {
+      "text": "wurde",
+      "type": "word",
+      "start": 82.88,
+      "end": 83.04
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 83.12,
+      "end": 83.2
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 83.28,
+      "end": 83.36
+    },
+    {
+      "text": "Aufsicht",
+      "type": "word",
+      "start": 83.44,
+      "end": 83.92
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 84,
+      "end": 84.16
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 84.24,
+      "end": 84.4
+    },
+    {
+      "text": "Geldbuße",
+      "type": "word",
+      "start": 84.44,
+      "end": 84.96
+    },
+    {
+      "text": "belegt",
+      "type": "word",
+      "start": 85.04,
+      "end": 85.44
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 85.76,
+      "end": 85.92
+    },
+    {
+      "text": "durfte",
+      "type": "word",
+      "start": 85.973,
+      "end": 86.24
+    },
+    {
+      "text": "zwei",
+      "type": "word",
+      "start": 86.32,
+      "end": 86.56
+    },
+    {
+      "text": "Jahre",
+      "type": "word",
+      "start": 86.64,
+      "end": 86.96
+    },
+    {
+      "text": "lang",
+      "type": "word",
+      "start": 87.08,
+      "end": 87.2
+    },
+    {
+      "text": "keine",
+      "type": "word",
+      "start": 87.28,
+      "end": 87.6
+    },
+    {
+      "text": "neuen",
+      "type": "word",
+      "start": 87.68,
+      "end": 87.84
+    },
+    {
+      "text": "Prüfaufträge",
+      "type": "word",
+      "start": 88,
+      "end": 88.8
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 88.88,
+      "end": 89.12
+    },
+    {
+      "text": "großen",
+      "type": "word",
+      "start": 89.24,
+      "end": 89.6
+    },
+    {
+      "text": "börsennotierten",
+      "type": "word",
+      "start": 89.68,
+      "end": 90.48
+    },
+    {
+      "text": "Firmen",
+      "type": "word",
+      "start": 90.64,
+      "end": 90.96
+    },
+    {
+      "text": "annehmen.",
+      "type": "word",
+      "start": 91.08,
+      "end": 91.68
+    },
+    {
+      "text": "Seit",
+      "type": "word",
+      "start": 91.92,
+      "end": 92.16
+    },
+    {
+      "text": "zweitausendeinundzwanzig",
+      "type": "word",
+      "start": 92.24,
+      "end": 93.52
+    },
+    {
+      "text": "gilt",
+      "type": "word",
+      "start": 93.68,
+      "end": 93.84
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 93.92,
+      "end": 94
+    },
+    {
+      "text": "neues",
+      "type": "word",
+      "start": 94.08,
+      "end": 94.4
+    },
+    {
+      "text": "Gesetz:",
+      "type": "word",
+      "start": 94.44,
+      "end": 95.08
+    },
+    {
+      "text": "Wirtschaftsprüfer",
+      "type": "word",
+      "start": 95.28,
+      "end": 96.24
+    },
+    {
+      "text": "müssen",
+      "type": "word",
+      "start": 96.32,
+      "end": 96.56
+    },
+    {
+      "text": "spätestens",
+      "type": "word",
+      "start": 96.64,
+      "end": 97.28
+    },
+    {
+      "text": "nach",
+      "type": "word",
+      "start": 97.32,
+      "end": 97.52
+    },
+    {
+      "text": "zehn",
+      "type": "word",
+      "start": 97.6,
+      "end": 97.84
+    },
+    {
+      "text": "Jahren",
+      "type": "word",
+      "start": 97.92,
+      "end": 98.24
+    },
+    {
+      "text": "wechseln",
+      "type": "word",
+      "start": 98.32,
+      "end": 98.8
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 98.96,
+      "end": 99.2
+    },
+    {
+      "text": "haften",
+      "type": "word",
+      "start": 99.44,
+      "end": 99.84
+    },
+    {
+      "text": "stärker.",
+      "type": "word",
+      "start": 99.92,
+      "end": 100.56
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 100.8,
+      "end": 100.88
+    },
+    {
+      "text": "BaFin",
+      "type": "word",
+      "start": 100.96,
+      "end": 101.44
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 101.52,
+      "end": 101.76
+    },
+    {
+      "text": "mehr",
+      "type": "word",
+      "start": 101.8,
+      "end": 101.92
+    },
+    {
+      "text": "Befugnisse",
+      "type": "word",
+      "start": 102,
+      "end": 102.56
+    },
+    {
+      "text": "bekommen.",
+      "type": "word",
+      "start": 102.64,
+      "end": 103.28
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 103.52,
+      "end": 103.76
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 103.84,
+      "end": 103.92
+    },
+    {
+      "text": "DAX",
+      "type": "word",
+      "start": 104,
+      "end": 104.4
+    },
+    {
+      "text": "wurde",
+      "type": "word",
+      "start": 104.48,
+      "end": 104.72
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 104.8,
+      "end": 104.88
+    },
+    {
+      "text": "dreißig",
+      "type": "word",
+      "start": 104.96,
+      "end": 105.44
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 105.68,
+      "end": 105.84
+    },
+    {
+      "text": "vierzig",
+      "type": "word",
+      "start": 105.92,
+      "end": 106.24
+    },
+    {
+      "text": "Firmen",
+      "type": "word",
+      "start": 106.4,
+      "end": 106.64
+    },
+    {
+      "text": "erweitert.",
+      "type": "word",
+      "start": 106.72,
+      "end": 107.6
+    },
+    {
+      "text": "Mit",
+      "type": "word",
+      "start": 107.68,
+      "end": 107.84
+    },
+    {
+      "text": "strengeren",
+      "type": "word",
+      "start": 107.96,
+      "end": 108.4
+    },
+    {
+      "text": "Regeln,",
+      "type": "word",
+      "start": 108.48,
+      "end": 109.04
+    },
+    {
+      "text": "wer",
+      "type": "word",
+      "start": 109.16,
+      "end": 109.28
+    },
+    {
+      "text": "überhaupt",
+      "type": "word",
+      "start": 109.36,
+      "end": 109.92
+    },
+    {
+      "text": "aufgenommen",
+      "type": "word",
+      "start": 110.04,
+      "end": 110.48
+    },
+    {
+      "text": "wird.",
+      "type": "word",
+      "start": 110.56,
+      "end": 111.12
+    }
+  ]
+}
