@@ -20,6 +20,7 @@ Referenz: 3 Videos „Every country's most wanted person“ (Kanal mostwanted_wo
   `countryFlag`/`flight`/`cityDot` via d3-geo + world-atlas (ISO-Nummern, z. B. 276 = DE), Texte `txt/popTxt/stamp/locLabel`,
   `caption`, `compose` (Zoom, Whip, Vignette, Korn)).
 - Folge = `videos2d/mXX/video.js`, gerendert über dieselbe Pipeline: `./make3d.sh videos2d/mXX Name` (~4 min).
+  make3d.sh kodiert final mit crf 23 / max 6 Mbit/s (Filmkorn bläht sonst auf >130 MB → Download scheitert).
 - Cover: `window.COVER_SCENE` in video.js + `node engine3d/cover.mjs videos2d/mXX --title "A|B|C" --hl 1 --y 0.04 --font anton`.
 
 ## Folgen
