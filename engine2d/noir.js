@@ -18,7 +18,7 @@ const topo = await (await fetch('/node_modules/world-atlas/countries-50m.json'))
 export const countries = feature(topo, topo.objects.countries).features;
 export const land = feature(topo, topo.objects.land);
 export const country = id => countries.find(f => f.id === id);
-export const CITY = { wien: [16.37, 48.21], muenchen: [11.58, 48.14], aschheim: [11.72, 48.17], manila: [120.98, 14.6], minsk: [27.56, 53.9], moskau: [37.62, 55.75], london: [-0.13, 51.5], badvoeslau: [16.2, 47.97], singapur: [103.82, 1.35], berlin: [13.4, 52.52] };
+export const CITY = { wien: [16.37, 48.21], muenchen: [11.58, 48.14], aschheim: [11.72, 48.17], manila: [120.98, 14.6], minsk: [27.56, 53.9], moskau: [37.62, 55.75], london: [-0.13, 51.5], badvoeslau: [16.2, 47.97], singapur: [103.82, 1.35], berlin: [13.4, 52.52], zuerich: [8.54, 47.37], regensdorf: [8.47, 47.43], goldach: [9.47, 47.47], frauenfeld: [8.9, 47.56], lagomera: [-17.25, 28.1], rom: [12.5, 41.9], paris: [2.35, 48.86] };
 
 function noisePattern(c1, c2, c3, seed = 3, size = 256, blobs = 160) {
   const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'); const r = rng(seed);
@@ -173,6 +173,8 @@ export function flag(code, x, y, w, h, g = ctx) {
   else if (code === 'us') { for (let i = 0; i < 13; i++) F(i % 2 ? '#fff' : '#b22234', x, y + i * h / 13, w, h / 13 + 1); F('#3c3b6e', x, y, w * 0.4, h * 7 / 13); g.fillStyle = '#fff'; for (let r = 0; r < 9; r++) for (let c = 0; c < (r % 2 ? 5 : 6); c++) { g.beginPath(); g.arc(x + w * 0.4 * ((c + (r % 2 ? 1 : 0.5)) / 6), y + h * 7 / 13 * ((r + 0.7) / 10), h * 0.012, 0, 7); g.fill(); } }
   else if (code === 'gb') { F('#012169', x, y, w, h); g.strokeStyle = '#fff'; g.lineWidth = h * 0.2; g.beginPath(); g.moveTo(x, y); g.lineTo(x + w, y + h); g.moveTo(x + w, y); g.lineTo(x, y + h); g.stroke(); g.strokeStyle = '#c8102e'; g.lineWidth = h * 0.07; g.stroke(); F('#fff', x, y + h * 0.37, w, h * 0.26); F('#fff', x + w / 2 - h * 0.13, y, h * 0.26, h); F('#c8102e', x, y + h * 0.42, w, h * 0.16); F('#c8102e', x + w / 2 - h * 0.08, y, h * 0.16, h); }
   else if (code === 'br') { F('#009c3b', x, y, w, h); g.fillStyle = '#ffdf00'; g.beginPath(); g.moveTo(x + w * 0.08, y + h / 2); g.lineTo(x + w / 2, y + h * 0.1); g.lineTo(x + w * 0.92, y + h / 2); g.lineTo(x + w / 2, y + h * 0.9); g.fill(); g.fillStyle = '#002776'; g.beginPath(); g.arc(x + w / 2, y + h / 2, h * 0.24, 0, 7); g.fill(); }
+  else if (code === 'ch') { F('#da291c', x, y, w, h); const a = h * 0.62, t = a * 0.3, cx = x + w / 2, cy = y + h / 2; F('#fff', cx - t / 2, cy - a / 2, t, a); F('#fff', cx - a / 2, cy - t / 2, a, t); }
+  else if (code === 'es') { F('#aa151b', x, y, w, h); F('#f1bf00', x, y + h / 4, w, h / 2); }
   else if (code === 'ru') { F('#fff', x, y, w, h / 3); F('#0039a6', x, y + h / 3, w, h / 3); F('#d52b1e', x, y + 2 * h / 3, w, h / 3 + 1); }
   g.restore();
 }

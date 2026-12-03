@@ -27,3 +27,6 @@ Referenz: 3 Videos „Every country's most wanted person“ (Kanal mostwanted_wo
 ## Folgen
 - m01 – Teil 1 Deutschland: Jan Marsalek (Wirecard, ~1,9 Mrd. €, Flug Bad Vöslau→Minsk, Moskau, Priester-Tarnidentität,
   Spionagering London verurteilt 2025) – 74 s
+- m02 – Teil 2 Schweiz: Walter Stürm, „Ausbrecherkönig“ (Schweiz hat keine öffentliche Most-Wanted-Liste → historischer Fall;
+  Goldach 1942, ~8 Ausbrüche, Regensdorf Ostern 1981 „Bin beim Ostereiersuchen“, Hungerstreik 1987 110 Tage, frei 1998,
+  stirbt 1999 in U-Haft Frauenfeld, Film 2021) – 73 s
