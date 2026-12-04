@@ -1,0 +1,340 @@
+{
+  "words": [
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 0,
+      "end": 0.16
+    },
+    {
+      "text": "Familie",
+      "type": "word",
+      "start": 0.267,
+      "end": 0.56
+    },
+    {
+      "text": "Albrecht",
+      "type": "word",
+      "start": 0.72,
+      "end": 1.36
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 1.64,
+      "end": 1.76
+    },
+    {
+      "text": "Aldi",
+      "type": "word",
+      "start": 1.8,
+      "end": 2.16
+    },
+    {
+      "text": "eines",
+      "type": "word",
+      "start": 2.24,
+      "end": 2.48
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "text": "größten",
+      "type": "word",
+      "start": 2.72,
+      "end": 3.2
+    },
+    {
+      "text": "Vermögen",
+      "type": "word",
+      "start": 3.24,
+      "end": 3.68
+    },
+    {
+      "text": "Deutschlands",
+      "type": "word",
+      "start": 3.76,
+      "end": 4.24
+    },
+    {
+      "text": "aufgebaut.",
+      "type": "word",
+      "start": 4.36,
+      "end": 5.28
+    },
+    {
+      "text": "Aber",
+      "type": "word",
+      "start": 5.32,
+      "end": 5.6
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 5.84,
+      "end": 6
+    },
+    {
+      "text": "Albrechts",
+      "type": "word",
+      "start": 6.16,
+      "end": 6.8
+    },
+    {
+      "text": "gehört",
+      "type": "word",
+      "start": 6.92,
+      "end": 7.28
+    },
+    {
+      "text": "Aldi",
+      "type": "word",
+      "start": 7.32,
+      "end": 7.52
+    },
+    {
+      "text": "gar",
+      "type": "word",
+      "start": 7.6,
+      "end": 7.76
+    },
+    {
+      "text": "nicht.",
+      "type": "word",
+      "start": 7.8,
+      "end": 8.32
+    },
+    {
+      "text": "Zumindest",
+      "type": "word",
+      "start": 8.56,
+      "end": 9.04
+    },
+    {
+      "text": "nicht",
+      "type": "word",
+      "start": 9.12,
+      "end": 9.28
+    },
+    {
+      "text": "direkt.",
+      "type": "word",
+      "start": 9.4,
+      "end": 9.96
+    },
+    {
+      "text": "Aldi",
+      "type": "word",
+      "start": 10.16,
+      "end": 10.56
+    },
+    {
+      "text": "gehört",
+      "type": "word",
+      "start": 10.64,
+      "end": 10.88
+    },
+    {
+      "text": "zum",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.12
+    },
+    {
+      "text": "größten",
+      "type": "word",
+      "start": 11.2,
+      "end": 11.6
+    },
+    {
+      "text": "Teil",
+      "type": "word",
+      "start": 11.68,
+      "end": 11.84
+    },
+    {
+      "text": "Stiftungen.",
+      "type": "word",
+      "start": 11.92,
+      "end": 12.8
+    },
+    {
+      "text": "Ich",
+      "type": "word",
+      "start": 13.04,
+      "end": 13.12
+    },
+    {
+      "text": "bin",
+      "type": "word",
+      "start": 13.2,
+      "end": 13.28
+    },
+    {
+      "text": "Richard.",
+      "type": "word",
+      "start": 13.36,
+      "end": 13.88
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 14,
+      "end": 14.16
+    },
+    {
+      "text": "heute",
+      "type": "word",
+      "start": 14.2,
+      "end": 14.4
+    },
+    {
+      "text": "zeige",
+      "type": "word",
+      "start": 14.48,
+      "end": 14.72
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 14.8,
+      "end": 14.88
+    },
+    {
+      "text": "dir,",
+      "type": "word",
+      "start": 15,
+      "end": 15.36
+    },
+    {
+      "text": "warum",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.6
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 15.68,
+      "end": 15.84
+    },
+    {
+      "text": "reichsten",
+      "type": "word",
+      "start": 15.96,
+      "end": 16.24
+    },
+    {
+      "text": "Familien",
+      "type": "word",
+      "start": 16.32,
+      "end": 16.88
+    },
+    {
+      "text": "ihr",
+      "type": "word",
+      "start": 16.96,
+      "end": 17.12
+    },
+    {
+      "text": "Vermögen",
+      "type": "word",
+      "start": 17.16,
+      "end": 17.6
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 17.68,
+      "end": 17.76
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 17.84,
+      "end": 18
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 18.08,
+      "end": 18.48
+    },
+    {
+      "text": "verschenken.",
+      "type": "word",
+      "start": 18.56,
+      "end": 19.36
+    },
+    {
+      "text": "Was",
+      "type": "word",
+      "start": 19.44,
+      "end": 19.52
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 19.56,
+      "end": 19.6
+    },
+    {
+      "text": "davon",
+      "type": "word",
+      "start": 19.68,
+      "end": 19.92
+    },
+    {
+      "text": "haben.",
+      "type": "word",
+      "start": 20,
+      "end": 20.56
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 20.68,
+      "end": 20.8
+    },
+    {
+      "text": "was",
+      "type": "word",
+      "start": 21.04,
+      "end": 21.2
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 21.36,
+      "end": 21.52
+    },
+    {
+      "text": "daraus",
+      "type": "word",
+      "start": 21.6,
+      "end": 21.92
+    },
+    {
+      "text": "lernen",
+      "type": "word",
+      "start": 22,
+      "end": 22.24
+    },
+    {
+      "text": "kannst.",
+      "type": "word",
+      "start": 22.32,
+      "end": 22.96
+    }
+  ]
+}

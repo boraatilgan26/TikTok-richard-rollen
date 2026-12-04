@@ -1,0 +1,1042 @@
+{
+  "words": [
+    {
+      "text": "Kapitel",
+      "type": "word",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "text": "fünf:",
+      "type": "word",
+      "start": 0.56,
+      "end": 1.04
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.6
+    },
+    {
+      "text": "Nachteile.",
+      "type": "word",
+      "start": 1.68,
+      "end": 2.4
+    },
+    {
+      "text": "Ich",
+      "type": "word",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 3.12,
+      "end": 3.2
+    },
+    {
+      "text": "dir",
+      "type": "word",
+      "start": 3.32,
+      "end": 3.44
+    },
+    {
+      "text": "nichts",
+      "type": "word",
+      "start": 3.52,
+      "end": 3.76
+    },
+    {
+      "text": "verkaufen.",
+      "type": "word",
+      "start": 3.84,
+      "end": 4.68
+    },
+    {
+      "text": "Eine",
+      "type": "word",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "text": "Familienstiftung",
+      "type": "word",
+      "start": 5.2,
+      "end": 6.24
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "text": "echte",
+      "type": "word",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "text": "Nachteile.",
+      "type": "word",
+      "start": 7.12,
+      "end": 8
+    },
+    {
+      "text": "Erstens:",
+      "type": "word",
+      "start": 8.32,
+      "end": 8.88
+    },
+    {
+      "text": "Schon",
+      "type": "word",
+      "start": 9.28,
+      "end": 9.44
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 9.52,
+      "end": 9.6
+    },
+    {
+      "text": "Gründung",
+      "type": "word",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "kostet",
+      "type": "word",
+      "start": 10.24,
+      "end": 10.64
+    },
+    {
+      "text": "Steuern.",
+      "type": "word",
+      "start": 10.68,
+      "end": 11.36
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 11.6,
+      "end": 11.76
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 11.8,
+      "end": 11.84
+    },
+    {
+      "text": "mein",
+      "type": "word",
+      "start": 11.92,
+      "end": 12
+    },
+    {
+      "text": "Vermögen",
+      "type": "word",
+      "start": 12.08,
+      "end": 12.48
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 12.68,
+      "end": 12.72
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 12.8,
+      "end": 13.2
+    },
+    {
+      "text": "gebe,",
+      "type": "word",
+      "start": 13.28,
+      "end": 13.76
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 13.84,
+      "end": 13.92
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 14,
+      "end": 14.08
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 14.12,
+      "end": 14.32
+    },
+    {
+      "text": "Schenkung.",
+      "type": "word",
+      "start": 14.4,
+      "end": 14.96
+    },
+    {
+      "text": "Wie",
+      "type": "word",
+      "start": 15.36,
+      "end": 15.52
+    },
+    {
+      "text": "hoch",
+      "type": "word",
+      "start": 15.6,
+      "end": 15.76
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 15.84,
+      "end": 15.92
+    },
+    {
+      "text": "Steuer",
+      "type": "word",
+      "start": 16,
+      "end": 16.32
+    },
+    {
+      "text": "ist,",
+      "type": "word",
+      "start": 16.4,
+      "end": 16.72
+    },
+    {
+      "text": "hängt",
+      "type": "word",
+      "start": 16.747,
+      "end": 16.88
+    },
+    {
+      "text": "davon",
+      "type": "word",
+      "start": 16.96,
+      "end": 17.2
+    },
+    {
+      "text": "ab,",
+      "type": "word",
+      "start": 17.28,
+      "end": 17.52
+    },
+    {
+      "text": "wer",
+      "type": "word",
+      "start": 17.64,
+      "end": 17.76
+    },
+    {
+      "text": "begünstigt",
+      "type": "word",
+      "start": 17.84,
+      "end": 18.4
+    },
+    {
+      "text": "ist.",
+      "type": "word",
+      "start": 18.56,
+      "end": 18.92
+    },
+    {
+      "text": "Sind",
+      "type": "word",
+      "start": 19.12,
+      "end": 19.36
+    },
+    {
+      "text": "nur",
+      "type": "word",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "text": "meine",
+      "type": "word",
+      "start": 19.64,
+      "end": 19.84
+    },
+    {
+      "text": "Kinder",
+      "type": "word",
+      "start": 19.92,
+      "end": 20.16
+    },
+    {
+      "text": "begünstigt,",
+      "type": "word",
+      "start": 20.24,
+      "end": 21.04
+    },
+    {
+      "text": "gilt",
+      "type": "word",
+      "start": 21.093,
+      "end": 21.2
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 21.28,
+      "end": 21.36
+    },
+    {
+      "text": "günstigste",
+      "type": "word",
+      "start": 21.44,
+      "end": 22
+    },
+    {
+      "text": "Steuerklasse.",
+      "type": "word",
+      "start": 22.08,
+      "end": 22.8
+    },
+    {
+      "text": "Zweitens:",
+      "type": "word",
+      "start": 23.44,
+      "end": 24.08
+    },
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 24.48,
+      "end": 24.64
+    },
+    {
+      "text": "Geld",
+      "type": "word",
+      "start": 24.72,
+      "end": 24.96
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 25.04,
+      "end": 25.2
+    },
+    {
+      "text": "weg.",
+      "type": "word",
+      "start": 25.28,
+      "end": 25.6
+    },
+    {
+      "text": "Ich",
+      "type": "word",
+      "start": 26,
+      "end": 26.16
+    },
+    {
+      "text": "kann",
+      "type": "word",
+      "start": 26.213,
+      "end": 26.32
+    },
+    {
+      "text": "nicht",
+      "type": "word",
+      "start": 26.373,
+      "end": 26.48
+    },
+    {
+      "text": "einfach",
+      "type": "word",
+      "start": 26.533,
+      "end": 26.72
+    },
+    {
+      "text": "sagen:",
+      "type": "word",
+      "start": 26.8,
+      "end": 27.2
+    },
+    {
+      "text": "Ich",
+      "type": "word",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 27.6,
+      "end": 27.76
+    },
+    {
+      "text": "meine",
+      "type": "word",
+      "start": 27.8,
+      "end": 27.92
+    },
+    {
+      "text": "Millionen",
+      "type": "word",
+      "start": 28,
+      "end": 28.48
+    },
+    {
+      "text": "zurück.",
+      "type": "word",
+      "start": 28.56,
+      "end": 29.08
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 29.28,
+      "end": 29.44
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 29.52,
+      "end": 30
+    },
+    {
+      "text": "gehört",
+      "type": "word",
+      "start": 30.08,
+      "end": 30.4
+    },
+    {
+      "text": "sich",
+      "type": "word",
+      "start": 30.453,
+      "end": 30.56
+    },
+    {
+      "text": "selbst.",
+      "type": "word",
+      "start": 30.64,
+      "end": 31.12
+    },
+    {
+      "text": "Eine",
+      "type": "word",
+      "start": 31.44,
+      "end": 31.68
+    },
+    {
+      "text": "Auflösung",
+      "type": "word",
+      "start": 31.8,
+      "end": 32.32
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 32.44,
+      "end": 32.56
+    },
+    {
+      "text": "schwierig",
+      "type": "word",
+      "start": 32.64,
+      "end": 33.2
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 33.36,
+      "end": 33.52
+    },
+    {
+      "text": "kostet",
+      "type": "word",
+      "start": 33.68,
+      "end": 34.08
+    },
+    {
+      "text": "wieder",
+      "type": "word",
+      "start": 34.12,
+      "end": 34.4
+    },
+    {
+      "text": "Steuern.",
+      "type": "word",
+      "start": 34.48,
+      "end": 35.2
+    },
+    {
+      "text": "Drittens:",
+      "type": "word",
+      "start": 35.52,
+      "end": 36.08
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 36.48,
+      "end": 36.56
+    },
+    {
+      "text": "Satzung",
+      "type": "word",
+      "start": 36.64,
+      "end": 37.12
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 37.2,
+      "end": 37.36
+    },
+    {
+      "text": "fast",
+      "type": "word",
+      "start": 37.52,
+      "end": 37.84
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 37.92,
+      "end": 38
+    },
+    {
+      "text": "Stein",
+      "type": "word",
+      "start": 38.08,
+      "end": 38.4
+    },
+    {
+      "text": "gemeißelt.",
+      "type": "word",
+      "start": 38.52,
+      "end": 39.04
+    },
+    {
+      "text": "Was",
+      "type": "word",
+      "start": 39.36,
+      "end": 39.52
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 39.6,
+      "end": 39.68
+    },
+    {
+      "text": "heute",
+      "type": "word",
+      "start": 39.76,
+      "end": 40
+    },
+    {
+      "text": "festlege,",
+      "type": "word",
+      "start": 40.08,
+      "end": 40.8
+    },
+    {
+      "text": "gilt",
+      "type": "word",
+      "start": 40.84,
+      "end": 41.04
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 41.16,
+      "end": 41.28
+    },
+    {
+      "text": "fünfzig",
+      "type": "word",
+      "start": 41.36,
+      "end": 41.76
+    },
+    {
+      "text": "Jahren",
+      "type": "word",
+      "start": 41.92,
+      "end": 42.16
+    },
+    {
+      "text": "noch.",
+      "type": "word",
+      "start": 42.24,
+      "end": 42.64
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 42.8,
+      "end": 42.96
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 43,
+      "end": 43.04
+    },
+    {
+      "text": "einen",
+      "type": "word",
+      "start": 43.08,
+      "end": 43.28
+    },
+    {
+      "text": "Fehler",
+      "type": "word",
+      "start": 43.32,
+      "end": 43.6
+    },
+    {
+      "text": "mache,",
+      "type": "word",
+      "start": 43.64,
+      "end": 44.16
+    },
+    {
+      "text": "lebt",
+      "type": "word",
+      "start": 44.24,
+      "end": 44.48
+    },
+    {
+      "text": "meine",
+      "type": "word",
+      "start": 44.52,
+      "end": 44.64
+    },
+    {
+      "text": "Familie",
+      "type": "word",
+      "start": 44.72,
+      "end": 45.12
+    },
+    {
+      "text": "damit.",
+      "type": "word",
+      "start": 45.2,
+      "end": 45.88
+    },
+    {
+      "text": "Viertens:",
+      "type": "word",
+      "start": 46.24,
+      "end": 46.8
+    },
+    {
+      "text": "Kosten.",
+      "type": "word",
+      "start": 47.2,
+      "end": 47.96
+    },
+    {
+      "text": "Beratung,",
+      "type": "word",
+      "start": 48.16,
+      "end": 48.96
+    },
+    {
+      "text": "Gründung,",
+      "type": "word",
+      "start": 49.12,
+      "end": 49.76
+    },
+    {
+      "text": "Verwaltung,",
+      "type": "word",
+      "start": 49.84,
+      "end": 50.8
+    },
+    {
+      "text": "jedes",
+      "type": "word",
+      "start": 50.88,
+      "end": 51.2
+    },
+    {
+      "text": "Jahr",
+      "type": "word",
+      "start": 51.28,
+      "end": 51.44
+    },
+    {
+      "text": "Buchhaltung",
+      "type": "word",
+      "start": 51.52,
+      "end": 52.16
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 52.24,
+      "end": 52.4
+    },
+    {
+      "text": "Steuererklärung.",
+      "type": "word",
+      "start": 52.48,
+      "end": 53.6
+    },
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 53.76,
+      "end": 53.92
+    },
+    {
+      "text": "lohnt",
+      "type": "word",
+      "start": 53.96,
+      "end": 54.08
+    },
+    {
+      "text": "sich",
+      "type": "word",
+      "start": 54.16,
+      "end": 54.32
+    },
+    {
+      "text": "erst",
+      "type": "word",
+      "start": 54.4,
+      "end": 54.64
+    },
+    {
+      "text": "ab",
+      "type": "word",
+      "start": 54.72,
+      "end": 54.8
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 54.84,
+      "end": 55.04
+    },
+    {
+      "text": "gewissen",
+      "type": "word",
+      "start": 55.12,
+      "end": 55.36
+    },
+    {
+      "text": "Größe.",
+      "type": "word",
+      "start": 55.44,
+      "end": 56.12
+    },
+    {
+      "text": "Viele",
+      "type": "word",
+      "start": 56.32,
+      "end": 56.56
+    },
+    {
+      "text": "Berater",
+      "type": "word",
+      "start": 56.64,
+      "end": 57.04
+    },
+    {
+      "text": "sprechen",
+      "type": "word",
+      "start": 57.12,
+      "end": 57.52
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 57.64,
+      "end": 57.76
+    },
+    {
+      "text": "mehreren",
+      "type": "word",
+      "start": 57.8,
+      "end": 58.24
+    },
+    {
+      "text": "Millionen",
+      "type": "word",
+      "start": 58.32,
+      "end": 58.88
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 59.04,
+      "end": 59.28
+    },
+    {
+      "text": "Vermögen.",
+      "type": "word",
+      "start": 59.36,
+      "end": 60.16
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 60.48,
+      "end": 60.64
+    },
+    {
+      "text": "fünftens:",
+      "type": "word",
+      "start": 60.72,
+      "end": 61.52
+    },
+    {
+      "text": "Streit",
+      "type": "word",
+      "start": 61.76,
+      "end": 62.24
+    },
+    {
+      "text": "verhindert",
+      "type": "word",
+      "start": 62.32,
+      "end": 62.72
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 62.8,
+      "end": 62.96
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 63.04,
+      "end": 63.44
+    },
+    {
+      "text": "nicht",
+      "type": "word",
+      "start": 63.52,
+      "end": 63.68
+    },
+    {
+      "text": "automatisch.",
+      "type": "word",
+      "start": 63.76,
+      "end": 64.68
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 64.88,
+      "end": 64.96
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 65.04,
+      "end": 65.12
+    },
+    {
+      "text": "Regeln",
+      "type": "word",
+      "start": 65.2,
+      "end": 65.44
+    },
+    {
+      "text": "schlecht",
+      "type": "word",
+      "start": 65.52,
+      "end": 65.84
+    },
+    {
+      "text": "sind,",
+      "type": "word",
+      "start": 65.88,
+      "end": 66.32
+    },
+    {
+      "text": "streitet",
+      "type": "word",
+      "start": 66.4,
+      "end": 66.8
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 66.84,
+      "end": 66.88
+    },
+    {
+      "text": "Familie",
+      "type": "word",
+      "start": 66.96,
+      "end": 67.44
+    },
+    {
+      "text": "eben",
+      "type": "word",
+      "start": 67.52,
+      "end": 67.76
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 67.84,
+      "end": 67.92
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 68,
+      "end": 68.08
+    },
+    {
+      "text": "Stiftung.",
+      "type": "word",
+      "start": 68.16,
+      "end": 68.64
+    },
+    {
+      "text": "Eine",
+      "type": "word",
+      "start": 69.28,
+      "end": 69.44
+    },
+    {
+      "text": "Familienstiftung",
+      "type": "word",
+      "start": 69.48,
+      "end": 70.48
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 70.56,
+      "end": 70.72
+    },
+    {
+      "text": "also",
+      "type": "word",
+      "start": 70.88,
+      "end": 71.04
+    },
+    {
+      "text": "kein",
+      "type": "word",
+      "start": 71.12,
+      "end": 71.36
+    },
+    {
+      "text": "Steuersparmodell",
+      "type": "word",
+      "start": 71.44,
+      "end": 72.4
+    },
+    {
+      "text": "für",
+      "type": "word",
+      "start": 72.48,
+      "end": 72.64
+    },
+    {
+      "text": "jeden.",
+      "type": "word",
+      "start": 72.72,
+      "end": 73.12
+    },
+    {
+      "text": "Sie",
+      "type": "word",
+      "start": 73.44,
+      "end": 73.52
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 73.6,
+      "end": 73.68
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 73.76,
+      "end": 73.84
+    },
+    {
+      "text": "Werkzeug",
+      "type": "word",
+      "start": 73.92,
+      "end": 74.48
+    },
+    {
+      "text": "für",
+      "type": "word",
+      "start": 74.56,
+      "end": 74.8
+    },
+    {
+      "text": "sehr",
+      "type": "word",
+      "start": 74.88,
+      "end": 75.04
+    },
+    {
+      "text": "große",
+      "type": "word",
+      "start": 75.2,
+      "end": 75.52
+    },
+    {
+      "text": "Vermögen,",
+      "type": "word",
+      "start": 75.6,
+      "end": 76.24
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 76.28,
+      "end": 76.32
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 76.44,
+      "end": 76.56
+    },
+    {
+      "text": "Generationen",
+      "type": "word",
+      "start": 76.92,
+      "end": 77.44
+    },
+    {
+      "text": "zusammenbleiben",
+      "type": "word",
+      "start": 77.48,
+      "end": 78.24
+    },
+    {
+      "text": "sollen.",
+      "type": "word",
+      "start": 78.32,
+      "end": 78.88
+    }
+  ]
+}

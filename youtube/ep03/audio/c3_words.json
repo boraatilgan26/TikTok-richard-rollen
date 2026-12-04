@@ -1,0 +1,1462 @@
+{
+  "words": [
+    {
+      "text": "Kapitel",
+      "type": "word",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "text": "drei:",
+      "type": "word",
+      "start": 0.48,
+      "end": 0.88
+    },
+    {
+      "text": "Weniger",
+      "type": "word",
+      "start": 1.44,
+      "end": 1.84
+    },
+    {
+      "text": "Steuern.",
+      "type": "word",
+      "start": 2,
+      "end": 2.76
+    },
+    {
+      "text": "Jedes",
+      "type": "word",
+      "start": 3.04,
+      "end": 3.52
+    },
+    {
+      "text": "Jahr.",
+      "type": "word",
+      "start": 3.6,
+      "end": 4.2
+    },
+    {
+      "text": "Nehmen",
+      "type": "word",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "text": "wir",
+      "type": "word",
+      "start": 4.88,
+      "end": 5.04
+    },
+    {
+      "text": "an,",
+      "type": "word",
+      "start": 5.16,
+      "end": 5.44
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "text": "habe",
+      "type": "word",
+      "start": 5.64,
+      "end": 5.84
+    },
+    {
+      "text": "Mietshäuser,",
+      "type": "word",
+      "start": 5.92,
+      "end": 6.72
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 6.8,
+      "end": 6.96
+    },
+    {
+      "text": "jedes",
+      "type": "word",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "text": "Jahr",
+      "type": "word",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 7.8,
+      "end": 8
+    },
+    {
+      "text": "Million",
+      "type": "word",
+      "start": 8.08,
+      "end": 8.4
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 8.56,
+      "end": 8.8
+    },
+    {
+      "text": "Gewinn",
+      "type": "word",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "text": "abwerfen.",
+      "type": "word",
+      "start": 9.28,
+      "end": 10.08
+    },
+    {
+      "text": "Gehören",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.64
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 10.72,
+      "end": 10.8
+    },
+    {
+      "text": "mir",
+      "type": "word",
+      "start": 10.88,
+      "end": 10.96
+    },
+    {
+      "text": "privat,",
+      "type": "word",
+      "start": 11.08,
+      "end": 11.76
+    },
+    {
+      "text": "zahle",
+      "type": "word",
+      "start": 11.84,
+      "end": 12.08
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 12.12,
+      "end": 12.16
+    },
+    {
+      "text": "darauf",
+      "type": "word",
+      "start": 12.2,
+      "end": 12.56
+    },
+    {
+      "text": "meinen",
+      "type": "word",
+      "start": 12.6,
+      "end": 12.88
+    },
+    {
+      "text": "persönlichen",
+      "type": "word",
+      "start": 13,
+      "end": 13.52
+    },
+    {
+      "text": "Steuersatz.",
+      "type": "word",
+      "start": 13.6,
+      "end": 14.44
+    },
+    {
+      "text": "Bei",
+      "type": "word",
+      "start": 14.64,
+      "end": 14.72
+    },
+    {
+      "text": "mir",
+      "type": "word",
+      "start": 14.8,
+      "end": 14.96
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 15.28,
+      "end": 15.36
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.52
+    },
+    {
+      "text": "Spitzensatz.",
+      "type": "word",
+      "start": 15.6,
+      "end": 16.72
+    },
+    {
+      "text": "Fünfundvierzig",
+      "type": "word",
+      "start": 16.76,
+      "end": 17.36
+    },
+    {
+      "text": "Prozent",
+      "type": "word",
+      "start": 17.52,
+      "end": 17.92
+    },
+    {
+      "text": "plus",
+      "type": "word",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "text": "Soli.",
+      "type": "word",
+      "start": 18.4,
+      "end": 19.2
+    },
+    {
+      "text": "Rund",
+      "type": "word",
+      "start": 19.24,
+      "end": 19.44
+    },
+    {
+      "text": "vierhundertfünfundsiebzigtausend",
+      "type": "word",
+      "start": 19.68,
+      "end": 21.28
+    },
+    {
+      "text": "Euro.",
+      "type": "word",
+      "start": 21.44,
+      "end": 21.84
+    },
+    {
+      "text": "Jedes",
+      "type": "word",
+      "start": 22.32,
+      "end": 22.72
+    },
+    {
+      "text": "Jahr.",
+      "type": "word",
+      "start": 22.8,
+      "end": 23.36
+    },
+    {
+      "text": "Gehören",
+      "type": "word",
+      "start": 23.68,
+      "end": 24
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.16
+    },
+    {
+      "text": "Häuser",
+      "type": "word",
+      "start": 24.187,
+      "end": 24.48
+    },
+    {
+      "text": "meiner",
+      "type": "word",
+      "start": 24.52,
+      "end": 24.72
+    },
+    {
+      "text": "Familienstiftung,",
+      "type": "word",
+      "start": 24.8,
+      "end": 26
+    },
+    {
+      "text": "zahlt",
+      "type": "word",
+      "start": 26.04,
+      "end": 26.24
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 26.28,
+      "end": 26.32
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 26.4,
+      "end": 26.88
+    },
+    {
+      "text": "Körperschaftsteuer.",
+      "type": "word",
+      "start": 26.96,
+      "end": 28.24
+    },
+    {
+      "text": "Fünfzehn",
+      "type": "word",
+      "start": 28.32,
+      "end": 28.747
+    },
+    {
+      "text": "Prozent",
+      "type": "word",
+      "start": 28.8,
+      "end": 29.12
+    },
+    {
+      "text": "plus",
+      "type": "word",
+      "start": 29.28,
+      "end": 29.44
+    },
+    {
+      "text": "Soli.",
+      "type": "word",
+      "start": 29.52,
+      "end": 30.08
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 30.32,
+      "end": 30.56
+    },
+    {
+      "text": "wenn",
+      "type": "word",
+      "start": 30.64,
+      "end": 30.72
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 30.8,
+      "end": 30.88
+    },
+    {
+      "text": "nur",
+      "type": "word",
+      "start": 30.96,
+      "end": 31.12
+    },
+    {
+      "text": "Vermögen",
+      "type": "word",
+      "start": 31.2,
+      "end": 31.6
+    },
+    {
+      "text": "verwaltet,",
+      "type": "word",
+      "start": 31.68,
+      "end": 32.48
+    },
+    {
+      "text": "also",
+      "type": "word",
+      "start": 32.6,
+      "end": 32.72
+    },
+    {
+      "text": "vermietet,",
+      "type": "word",
+      "start": 32.88,
+      "end": 33.68
+    },
+    {
+      "text": "kommt",
+      "type": "word",
+      "start": 33.76,
+      "end": 34
+    },
+    {
+      "text": "keine",
+      "type": "word",
+      "start": 34.08,
+      "end": 34.32
+    },
+    {
+      "text": "Gewerbesteuer",
+      "type": "word",
+      "start": 34.36,
+      "end": 34.96
+    },
+    {
+      "text": "dazu.",
+      "type": "word",
+      "start": 35.04,
+      "end": 35.76
+    },
+    {
+      "text": "Macht",
+      "type": "word",
+      "start": 35.84,
+      "end": 36.08
+    },
+    {
+      "text": "rund",
+      "type": "word",
+      "start": 36.12,
+      "end": 36.4
+    },
+    {
+      "text": "hundertsechzigtausend",
+      "type": "word",
+      "start": 36.48,
+      "end": 37.6
+    },
+    {
+      "text": "Euro.",
+      "type": "word",
+      "start": 37.68,
+      "end": 38.48
+    },
+    {
+      "text": "Vierhundertfünfundsiebzigtausend",
+      "type": "word",
+      "start": 38.56,
+      "end": 40.08
+    },
+    {
+      "text": "gegen",
+      "type": "word",
+      "start": 40.32,
+      "end": 40.56
+    },
+    {
+      "text": "hundertsechzigtausend.",
+      "type": "word",
+      "start": 40.64,
+      "end": 42.32
+    },
+    {
+      "text": "Jetzt",
+      "type": "word",
+      "start": 42.4,
+      "end": 42.72
+    },
+    {
+      "text": "kommt",
+      "type": "word",
+      "start": 42.8,
+      "end": 42.96
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 43,
+      "end": 43.04
+    },
+    {
+      "text": "Haken:",
+      "type": "word",
+      "start": 43.12,
+      "end": 43.76
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 44,
+      "end": 44.08
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 44.16,
+      "end": 44.24
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 44.32,
+      "end": 44.72
+    },
+    {
+      "text": "Geld",
+      "type": "word",
+      "start": 44.8,
+      "end": 45.04
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 45.12,
+      "end": 45.2
+    },
+    {
+      "text": "meine",
+      "type": "word",
+      "start": 45.24,
+      "end": 45.36
+    },
+    {
+      "text": "Familie",
+      "type": "word",
+      "start": 45.52,
+      "end": 46
+    },
+    {
+      "text": "auszahlt,",
+      "type": "word",
+      "start": 46.16,
+      "end": 46.8
+    },
+    {
+      "text": "wird",
+      "type": "word",
+      "start": 46.84,
+      "end": 46.96
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 47.08,
+      "end": 47.2
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 47.28,
+      "end": 47.52
+    },
+    {
+      "text": "einmal",
+      "type": "word",
+      "start": 47.6,
+      "end": 47.84
+    },
+    {
+      "text": "besteuert.",
+      "type": "word",
+      "start": 47.96,
+      "end": 48.8
+    },
+    {
+      "text": "Mit",
+      "type": "word",
+      "start": 48.88,
+      "end": 48.96
+    },
+    {
+      "text": "sechsundzwanzig",
+      "type": "word",
+      "start": 49.04,
+      "end": 49.76
+    },
+    {
+      "text": "Komma",
+      "type": "word",
+      "start": 49.84,
+      "end": 50
+    },
+    {
+      "text": "vier",
+      "type": "word",
+      "start": 50.16,
+      "end": 50.24
+    },
+    {
+      "text": "Prozent,",
+      "type": "word",
+      "start": 50.4,
+      "end": 51.2
+    },
+    {
+      "text": "wie",
+      "type": "word",
+      "start": 51.28,
+      "end": 51.36
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 51.44,
+      "end": 51.52
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 51.6,
+      "end": 51.76
+    },
+    {
+      "text": "Dividende.",
+      "type": "word",
+      "start": 51.84,
+      "end": 52.72
+    },
+    {
+      "text": "Selbst",
+      "type": "word",
+      "start": 53.04,
+      "end": 53.36
+    },
+    {
+      "text": "wenn",
+      "type": "word",
+      "start": 53.387,
+      "end": 53.44
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 53.52,
+      "end": 53.76
+    },
+    {
+      "text": "alles",
+      "type": "word",
+      "start": 53.92,
+      "end": 54.08
+    },
+    {
+      "text": "ausschüttet,",
+      "type": "word",
+      "start": 54.16,
+      "end": 54.96
+    },
+    {
+      "text": "landet",
+      "type": "word",
+      "start": 55.08,
+      "end": 55.28
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 55.36,
+      "end": 55.52
+    },
+    {
+      "text": "insgesamt",
+      "type": "word",
+      "start": 55.64,
+      "end": 56.16
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 56.24,
+      "end": 56.4
+    },
+    {
+      "text": "rund",
+      "type": "word",
+      "start": 56.44,
+      "end": 56.64
+    },
+    {
+      "text": "achtunddreißig",
+      "type": "word",
+      "start": 56.8,
+      "end": 57.44
+    },
+    {
+      "text": "Prozent.",
+      "type": "word",
+      "start": 57.52,
+      "end": 58.48
+    },
+    {
+      "text": "Immer",
+      "type": "word",
+      "start": 58.52,
+      "end": 58.64
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 58.72,
+      "end": 58.88
+    },
+    {
+      "text": "weniger",
+      "type": "word",
+      "start": 58.96,
+      "end": 59.36
+    },
+    {
+      "text": "als",
+      "type": "word",
+      "start": 59.52,
+      "end": 59.68
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 59.76,
+      "end": 59.84
+    },
+    {
+      "text": "siebenundvierzig",
+      "type": "word",
+      "start": 59.92,
+      "end": 60.64
+    },
+    {
+      "text": "Komma",
+      "type": "word",
+      "start": 60.8,
+      "end": 61.04
+    },
+    {
+      "text": "fünf",
+      "type": "word",
+      "start": 61.08,
+      "end": 61.24
+    },
+    {
+      "text": "Prozent",
+      "type": "word",
+      "start": 61.28,
+      "end": 61.76
+    },
+    {
+      "text": "privat.",
+      "type": "word",
+      "start": 61.88,
+      "end": 62.8
+    },
+    {
+      "text": "Aber",
+      "type": "word",
+      "start": 62.84,
+      "end": 63.04
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 63.16,
+      "end": 63.28
+    },
+    {
+      "text": "eigentliche",
+      "type": "word",
+      "start": 63.32,
+      "end": 63.84
+    },
+    {
+      "text": "Trick",
+      "type": "word",
+      "start": 63.92,
+      "end": 64.24
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 64.36,
+      "end": 64.48
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 64.56,
+      "end": 64.64
+    },
+    {
+      "text": "anderer:",
+      "type": "word",
+      "start": 64.72,
+      "end": 65.6
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 65.64,
+      "end": 65.68
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 65.76,
+      "end": 66.32
+    },
+    {
+      "text": "muss",
+      "type": "word",
+      "start": 66.4,
+      "end": 66.56
+    },
+    {
+      "text": "gar",
+      "type": "word",
+      "start": 66.64,
+      "end": 66.8
+    },
+    {
+      "text": "nicht",
+      "type": "word",
+      "start": 66.88,
+      "end": 67.04
+    },
+    {
+      "text": "alles",
+      "type": "word",
+      "start": 67.16,
+      "end": 67.28
+    },
+    {
+      "text": "ausschütten.",
+      "type": "word",
+      "start": 67.36,
+      "end": 68.24
+    },
+    {
+      "text": "Was",
+      "type": "word",
+      "start": 68.32,
+      "end": 68.4
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 68.48,
+      "end": 68.56
+    },
+    {
+      "text": "behält,",
+      "type": "word",
+      "start": 68.68,
+      "end": 69.2
+    },
+    {
+      "text": "kann",
+      "type": "word",
+      "start": 69.253,
+      "end": 69.36
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 69.44,
+      "end": 69.52
+    },
+    {
+      "text": "fast",
+      "type": "word",
+      "start": 69.6,
+      "end": 69.92
+    },
+    {
+      "text": "ungekürzt",
+      "type": "word",
+      "start": 70,
+      "end": 70.64
+    },
+    {
+      "text": "wieder",
+      "type": "word",
+      "start": 70.68,
+      "end": 70.88
+    },
+    {
+      "text": "anlegen.",
+      "type": "word",
+      "start": 70.96,
+      "end": 71.84
+    },
+    {
+      "text": "Wie",
+      "type": "word",
+      "start": 71.92,
+      "end": 72
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 72.08,
+      "end": 72.16
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 72.24,
+      "end": 72.32
+    },
+    {
+      "text": "Holding",
+      "type": "word",
+      "start": 72.36,
+      "end": 72.72
+    },
+    {
+      "text": "aus",
+      "type": "word",
+      "start": 72.8,
+      "end": 72.88
+    },
+    {
+      "text": "meinem",
+      "type": "word",
+      "start": 72.92,
+      "end": 73.12
+    },
+    {
+      "text": "ersten",
+      "type": "word",
+      "start": 73.2,
+      "end": 73.52
+    },
+    {
+      "text": "Video.",
+      "type": "word",
+      "start": 73.6,
+      "end": 74.32
+    },
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 74.4,
+      "end": 74.48
+    },
+    {
+      "text": "Geld",
+      "type": "word",
+      "start": 74.56,
+      "end": 74.96
+    },
+    {
+      "text": "arbeitet",
+      "type": "word",
+      "start": 75.04,
+      "end": 75.44
+    },
+    {
+      "text": "weiter,",
+      "type": "word",
+      "start": 75.52,
+      "end": 76.16
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 76.24,
+      "end": 76.32
+    },
+    {
+      "text": "rund",
+      "type": "word",
+      "start": 76.36,
+      "end": 76.56
+    },
+    {
+      "text": "sechzehn",
+      "type": "word",
+      "start": 76.64,
+      "end": 77
+    },
+    {
+      "text": "Prozent",
+      "type": "word",
+      "start": 77.04,
+      "end": 77.36
+    },
+    {
+      "text": "Steuer",
+      "type": "word",
+      "start": 77.44,
+      "end": 77.84
+    },
+    {
+      "text": "statt",
+      "type": "word",
+      "start": 78,
+      "end": 78.24
+    },
+    {
+      "text": "fast",
+      "type": "word",
+      "start": 78.32,
+      "end": 78.56
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 78.6,
+      "end": 78.64
+    },
+    {
+      "text": "Hälfte.",
+      "type": "word",
+      "start": 78.72,
+      "end": 79.68
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 79.8,
+      "end": 79.92
+    },
+    {
+      "text": "wenn",
+      "type": "word",
+      "start": 79.96,
+      "end": 80.08
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 80.12,
+      "end": 80.16
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 80.24,
+      "end": 80.72
+    },
+    {
+      "text": "größere",
+      "type": "word",
+      "start": 80.8,
+      "end": 81.2
+    },
+    {
+      "text": "Anteile",
+      "type": "word",
+      "start": 81.28,
+      "end": 81.76
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 81.84,
+      "end": 81.92
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 81.973,
+      "end": 82.08
+    },
+    {
+      "text": "Firma",
+      "type": "word",
+      "start": 82.24,
+      "end": 82.48
+    },
+    {
+      "text": "hält,",
+      "type": "word",
+      "start": 82.56,
+      "end": 83.04
+    },
+    {
+      "text": "sind",
+      "type": "word",
+      "start": 83.12,
+      "end": 83.28
+    },
+    {
+      "text": "deren",
+      "type": "word",
+      "start": 83.36,
+      "end": 83.6
+    },
+    {
+      "text": "Dividenden",
+      "type": "word",
+      "start": 83.68,
+      "end": 84.24
+    },
+    {
+      "text": "sogar",
+      "type": "word",
+      "start": 84.28,
+      "end": 84.56
+    },
+    {
+      "text": "zu",
+      "type": "word",
+      "start": 84.64,
+      "end": 84.8
+    },
+    {
+      "text": "fünfundneunzig",
+      "type": "word",
+      "start": 84.88,
+      "end": 85.6
+    },
+    {
+      "text": "Prozent",
+      "type": "word",
+      "start": 85.68,
+      "end": 86.08
+    },
+    {
+      "text": "steuerfrei.",
+      "type": "word",
+      "start": 86.16,
+      "end": 87.2
+    },
+    {
+      "text": "Genau",
+      "type": "word",
+      "start": 87.32,
+      "end": 87.6
+    },
+    {
+      "text": "wie",
+      "type": "word",
+      "start": 87.68,
+      "end": 87.76
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 87.84,
+      "end": 87.92
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 87.96,
+      "end": 88
+    },
+    {
+      "text": "Holding.",
+      "type": "word",
+      "start": 88.08,
+      "end": 89.04
+    },
+    {
+      "text": "Über",
+      "type": "word",
+      "start": 89.08,
+      "end": 89.28
+    },
+    {
+      "text": "dreißig",
+      "type": "word",
+      "start": 89.36,
+      "end": 89.76
+    },
+    {
+      "text": "Jahre",
+      "type": "word",
+      "start": 89.84,
+      "end": 90.24
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 90.32,
+      "end": 90.4
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 90.48,
+      "end": 90.56
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 90.64,
+      "end": 90.72
+    },
+    {
+      "text": "gewaltiger",
+      "type": "word",
+      "start": 90.8,
+      "end": 91.44
+    },
+    {
+      "text": "Unterschied.",
+      "type": "word",
+      "start": 91.52,
+      "end": 92.48
+    },
+    {
+      "text": "Rechnen",
+      "type": "word",
+      "start": 92.56,
+      "end": 92.8
+    },
+    {
+      "text": "wir",
+      "type": "word",
+      "start": 92.88,
+      "end": 93.04
+    },
+    {
+      "text": "ganz",
+      "type": "word",
+      "start": 93.12,
+      "end": 93.28
+    },
+    {
+      "text": "simpel:",
+      "type": "word",
+      "start": 93.4,
+      "end": 93.88
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 94.08,
+      "end": 94.16
+    },
+    {
+      "text": "Stiftung",
+      "type": "word",
+      "start": 94.24,
+      "end": 94.64
+    },
+    {
+      "text": "behält",
+      "type": "word",
+      "start": 94.72,
+      "end": 95.04
+    },
+    {
+      "text": "jedes",
+      "type": "word",
+      "start": 95.12,
+      "end": 95.44
+    },
+    {
+      "text": "Jahr",
+      "type": "word",
+      "start": 95.52,
+      "end": 95.76
+    },
+    {
+      "text": "rund",
+      "type": "word",
+      "start": 95.8,
+      "end": 96
+    },
+    {
+      "text": "dreihundertfünfzehntausend",
+      "type": "word",
+      "start": 96.16,
+      "end": 97.52
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 97.6,
+      "end": 97.92
+    },
+    {
+      "text": "mehr",
+      "type": "word",
+      "start": 98,
+      "end": 98.32
+    },
+    {
+      "text": "als",
+      "type": "word",
+      "start": 98.48,
+      "end": 98.64
+    },
+    {
+      "text": "ich",
+      "type": "word",
+      "start": 98.72,
+      "end": 98.88
+    },
+    {
+      "text": "privat.",
+      "type": "word",
+      "start": 99,
+      "end": 99.84
+    },
+    {
+      "text": "Mal",
+      "type": "word",
+      "start": 99.92,
+      "end": 100.08
+    },
+    {
+      "text": "dreißig",
+      "type": "word",
+      "start": 100.16,
+      "end": 100.56
+    },
+    {
+      "text": "Jahre",
+      "type": "word",
+      "start": 100.64,
+      "end": 101.04
+    },
+    {
+      "text": "sind",
+      "type": "word",
+      "start": 101.2,
+      "end": 101.28
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 101.36,
+      "end": 101.6
+    },
+    {
+      "text": "über",
+      "type": "word",
+      "start": 101.76,
+      "end": 101.92
+    },
+    {
+      "text": "neun",
+      "type": "word",
+      "start": 102.08,
+      "end": 102.32
+    },
+    {
+      "text": "Millionen",
+      "type": "word",
+      "start": 102.4,
+      "end": 102.88
+    },
+    {
+      "text": "Euro.",
+      "type": "word",
+      "start": 103.04,
+      "end": 103.76
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 103.84,
+      "end": 103.92
+    },
+    {
+      "text": "da",
+      "type": "word",
+      "start": 103.96,
+      "end": 104
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 104.08,
+      "end": 104.16
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 104.28,
+      "end": 104.4
+    },
+    {
+      "text": "kein",
+      "type": "word",
+      "start": 104.44,
+      "end": 104.72
+    },
+    {
+      "text": "einziger",
+      "type": "word",
+      "start": 104.76,
+      "end": 105.2
+    },
+    {
+      "text": "Cent",
+      "type": "word",
+      "start": 105.28,
+      "end": 105.52
+    },
+    {
+      "text": "Zinseszins",
+      "type": "word",
+      "start": 105.6,
+      "end": 106.32
+    },
+    {
+      "text": "eingerechnet.",
+      "type": "word",
+      "start": 106.44,
+      "end": 107.52
+    },
+    {
+      "text": "Mehr",
+      "type": "word",
+      "start": 107.6,
+      "end": 107.76
+    },
+    {
+      "text": "Geld,",
+      "type": "word",
+      "start": 107.84,
+      "end": 108.24
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 108.32,
+      "end": 108.4
+    },
+    {
+      "text": "arbeitet.",
+      "type": "word",
+      "start": 108.56,
+      "end": 109.44
+    },
+    {
+      "text": "Mehr",
+      "type": "word",
+      "start": 109.52,
+      "end": 109.68
+    },
+    {
+      "text": "Zinseszins.",
+      "type": "word",
+      "start": 109.84,
+      "end": 110.96
+    },
+    {
+      "text": "Generation",
+      "type": "word",
+      "start": 111.36,
+      "end": 111.76
+    },
+    {
+      "text": "für",
+      "type": "word",
+      "start": 111.92,
+      "end": 112
+    },
+    {
+      "text": "Generation.",
+      "type": "word",
+      "start": 112.08,
+      "end": 113.12
+    }
+  ]
+}

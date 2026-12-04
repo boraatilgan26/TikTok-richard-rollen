@@ -1,0 +1,51 @@
+[
+ {
+  "id": "c0",
+  "name": "Intro",
+  "card": 0.0,
+  "start": 0.4,
+  "end": 22.827
+ },
+ {
+  "id": "c1",
+  "name": "Kapitel 1: Was ist eine Familienstiftung?",
+  "card": 22.827,
+  "start": 24.227,
+  "end": 131.053
+ },
+ {
+  "id": "c2",
+  "name": "Kapitel 2: Das Vermögen bleibt zusammen",
+  "card": 131.053,
+  "start": 132.453,
+  "end": 230.103
+ },
+ {
+  "id": "c3",
+  "name": "Kapitel 3: Weniger Steuern – jedes Jahr",
+  "card": 230.103,
+  "start": 231.503,
+  "end": 342.328
+ },
+ {
+  "id": "c4",
+  "name": "Kapitel 4: Der Haken – die Erbersatzsteuer",
+  "card": 342.328,
+  "start": 343.728,
+  "end": 438.313
+ },
+ {
+  "id": "c5",
+  "name": "Kapitel 5: Die Nachteile",
+  "card": 438.313,
+  "start": 439.713,
+  "end": 516.97
+ },
+ {
+  "id": "c6",
+  "name": "Was du daraus lernen kannst",
+  "card": 516.97,
+  "start": 518.37,
+  "end": 610.137
+ }
+]
