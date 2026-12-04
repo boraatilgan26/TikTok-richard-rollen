@@ -30,3 +30,5 @@ Referenz: 3 Videos „Every country's most wanted person“ (Kanal mostwanted_wo
 - m02 – Teil 2 Schweiz: Walter Stürm, „Ausbrecherkönig“ (Schweiz hat keine öffentliche Most-Wanted-Liste → historischer Fall;
   Goldach 1942, ~8 Ausbrüche, Regensdorf Ostern 1981 „Bin beim Ostereiersuchen“, Hungerstreik 1987 110 Tage, frei 1998,
   stirbt 1999 in U-Haft Frauenfeld, Film 2021) – 73 s
+- m03 – Teil 3 Italien: Matteo Messina Denaro (Castelvetrano 1962, Falcone/Borsellino 1992, Bomben 1993, 30 J. Flucht,
+  gefasst 16.01.2023 Klinik La Maddalena Palermo als „Andrea Bonafede“, Versteck Campobello di Mazara, †25.09.2023) – 76 s

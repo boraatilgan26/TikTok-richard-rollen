@@ -18,7 +18,7 @@ const topo = await (await fetch('/node_modules/world-atlas/countries-50m.json'))
 export const countries = feature(topo, topo.objects.countries).features;
 export const land = feature(topo, topo.objects.land);
 export const country = id => countries.find(f => f.id === id);
-export const CITY = { wien: [16.37, 48.21], muenchen: [11.58, 48.14], aschheim: [11.72, 48.17], manila: [120.98, 14.6], minsk: [27.56, 53.9], moskau: [37.62, 55.75], london: [-0.13, 51.5], badvoeslau: [16.2, 47.97], singapur: [103.82, 1.35], berlin: [13.4, 52.52], zuerich: [8.54, 47.37], regensdorf: [8.47, 47.43], goldach: [9.47, 47.47], frauenfeld: [8.9, 47.56], lagomera: [-17.25, 28.1], rom: [12.5, 41.9], paris: [2.35, 48.86] };
+export const CITY = { wien: [16.37, 48.21], muenchen: [11.58, 48.14], aschheim: [11.72, 48.17], manila: [120.98, 14.6], minsk: [27.56, 53.9], moskau: [37.62, 55.75], london: [-0.13, 51.5], badvoeslau: [16.2, 47.97], singapur: [103.82, 1.35], berlin: [13.4, 52.52], zuerich: [8.54, 47.37], regensdorf: [8.47, 47.43], goldach: [9.47, 47.47], frauenfeld: [8.9, 47.56], lagomera: [-17.25, 28.1], rom: [12.5, 41.9], paris: [2.35, 48.86], palermo: [13.36, 38.12], castelvetrano: [12.79, 37.68], campobello: [12.75, 37.63], florenz: [11.26, 43.77], mailand: [9.19, 45.46], capaci: [13.24, 38.17] };
 
 function noisePattern(c1, c2, c3, seed = 3, size = 256, blobs = 160) {
   const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'); const r = rng(seed);
