@@ -5,7 +5,7 @@ Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Te
 
 ## Engine (`engine/`)
 - `core.js` – Canvas 1920×1080, Kamera (Zoom/Schwenk pro Szene), UI-Bausteine (text, pill, stamp, panel, bar, arrow, coinFlow, check/cross),
-  Untertitel (Satzstücke, aktives Wort gold, „26 Komma 4“ → „26,4“), Timeline, `wi()`-Wortsuche.
+  Untertitel (seit 04.12.2026 AUS – Nutzerwunsch; nur mit `setup({captions: true})`), Timeline, `wi()`-Wortsuche.
 - `characters.js` – `actor(kind, {x, s, talk, keys, enter, exit, prop})`. Figuren: richard, finanzamt, nurse, son, daughter, wife, banker, judge, normal.
   Posen: idle, point, pointUp, pointDown, up, hip, hold, shrug, chin, wave, present, count, fist, phone, cross, give.
   Ausdrücke: neutral, smug, happy, laugh, shock, angry, worried, sad, thinking, serious, wink.
@@ -23,6 +23,7 @@ Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Te
 2. ElevenLabs: je Kapitel EIN Take (Rob `5euSC8RarC3AHrZ242sr`, `eleven_v4`) → `audio/cN_raw.mp3`; Transkript → `audio/cN_words.json`.
 3. `cd youtube && npm install && python3 engine/prep.py epXX 1.1 1.8`
 4. `epXX/video.js` (Vorlage `ep01/video.js`): Szenen in Skript-Reihenfolge, Anker mit `w('Wort')` (Cursor läuft mit).
+   - KEINE Untertitel (Nutzerwunsch). Unteren Bildbereich darf die Grafik jetzt mitnutzen.
 5. Stills: `node engine/render.mjs epXX --stills …`
 6. Render: 4 Teile parallel (`--from/--to/--out epXX/parts/pN.mp4`), dann `./make_yt.sh epXX Titel`.
 7. Zu JEDER Folge `epXX/beschreibung.txt`: klickstarker Titel (≤ 60 Zeichen, ergänzt das Thumbnail statt es zu wiederholen, ehrlich – kein falsches Versprechen) + 2 Alternativen, 2–3 Sätze Teaser, Kapitelmarken, Quellen; darunter der feste Block aus `beschreibung_vorlage.txt`. Beides dem Nutzer im Chat mitgeben.

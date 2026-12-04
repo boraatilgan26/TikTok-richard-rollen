@@ -187,8 +187,9 @@ function camAt(S, lt, dur) {
   const k = (c.ease || easeInOut)(clamp(lt / dur));
   return { z: lerp(a.z ?? 1, b.z ?? 1, k), cx: lerp(a.cx ?? W / 2, b.cx ?? W / 2, k), cy: lerp(a.cy ?? H / 2, b.cy ?? H / 2, k) };
 }
-export function setup({ words, mouth, chapters, scenes, duration, capMap }) {
-  Object.assign(STATE, { words, mouth, chapters, duration });
+// Untertitel sind seit 04.12.2026 AUS (Wunsch des Nutzers); nur mit captions: true wieder an.
+export function setup({ words, mouth, chapters, scenes, duration, capMap, captions = false }) {
+  Object.assign(STATE, { words, mouth, chapters, duration, captions });
   buildCaptions(words, capMap);
   STATE.scenes = scenes.map((s, i) => ({ ...s, end: scenes[i + 1] ? scenes[i + 1].start : duration }));
   STATE.scenes.forEach((s, i) => { if (i > 0 && !s.noWhoosh) STATE.sfx.push({ t: Math.max(0, s.start - 0.1), type: s.cut === 'soft' ? 'swipe' : 'whoosh' }); (s.sfx || []).forEach(e => STATE.sfx.push(e)); });
@@ -212,7 +213,7 @@ export function renderFrame(t) {
   dust(t);
   vignette();
   x.save(); x.globalAlpha = 1 - (1 - tin) * 0.7; S.ui && S.ui(t, lt, S); x.restore();
-  if (!S.noCaption) drawCaption(t);
+  if (STATE.captions && !S.noCaption) drawCaption(t);
   // Szenenstart-Flash
   if (si > 0 && lt < 0.12 && S.cut !== 'none') { x.fillStyle = `rgba(255,255,255,${0.07 * (1 - lt / 0.12)})`; x.fillRect(0, 0, W, H); }
   return si;

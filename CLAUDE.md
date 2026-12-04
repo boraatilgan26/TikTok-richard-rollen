@@ -51,6 +51,7 @@ Täglich ein 9:16-Video (~60 s) im Flat-Chibi-Stil: „Heute ist Richard [Rolle]
 - Stil „Richard 2.0“: Neon-Welt wie Haupt-Account, Richard mit Gesicht/Gesten/Lippensync, 16:9, 10–15 min. Details + Ablauf: `youtube/README.md`.
 - Richard spricht in Ich-Form; je Kapitel EIN ElevenLabs-Take; Caption/Beschreibung immer mit „Keine Steuer-/Finanzberatung“.
 - Intro max. ~25 s gesprochen, dann sofort erstes Kapitel. Hinweis „Keine Steuerberatung“ nur kurz EINBLENDEN, nicht sprechen. Inhaltsdichte wie ep01 lassen (Nutzer: Inhalt war gut).
+- KEINE Untertitel im Video (Nutzerwunsch 04.12.2026; Engine-Standard `captions: false`).
 - Zu JEDEM Video im Chat mitgeben: klickstarken Titel (+2 Alternativen) und Beschreibung (Teaser + Kapitel + fester Block aus `youtube/beschreibung_vorlage.txt`).
 - ep01 (28.11.2026) – Warum zahlen Millionäre weniger Steuern als du? → nächste Folge: Wirecard (1,9 Mrd.).
 - ep02 (01.12.2026) – Wirecard: Wie 1,9 Milliarden verschwanden → nächste Folge: Familienstiftung.
