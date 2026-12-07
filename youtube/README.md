@@ -36,5 +36,6 @@ Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Te
 - ep04 (07.12.2026) – Immobilien nach 10 Jahren steuerfrei verkaufen (10-Jahres-Regel, AfA-Hinzurechnung 150k→178,8k ≈ 75k Steuer, Eigennutzung 3 Kalenderjahre, Drei-Objekt-Grenze, Erben/Schenken, GmbH vs. privat, beleihen statt verkaufen) → nächste: Cum-Ex (True Crime: größter Steuerraub)
 
 ## Zeitplan
+- PAUSIERT seit 07.12.2026 (Wunsch des Nutzers): geplante Aufgabe deaktiviert. Beim Fortsetzen: ep05 = Cum-Ex.
 - Geplante Aufgabe täglich 13:17 (Berlin): prüft das Datum der letzten Folge oben; erst wenn ≥ 3 Tage vergangen sind (seit 01.12.2026; vorher 4), entsteht die nächste Folge (fertig bis 16 Uhr). Sonst sofort beenden.
 - Nach jeder Folge hier unter „Folgen“ mit Datum eintragen (das Datum steuert den 3-Tage-Rhythmus) und „nächste:“ festlegen.
