@@ -1,0 +1,1336 @@
+{
+  "words": [
+    {
+      "text": "Was",
+      "type": "word",
+      "start": 0,
+      "end": 0.2
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 0.24,
+      "end": 0.36
+    },
+    {
+      "text": "daraus",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "text": "lernen",
+      "type": "word",
+      "start": 0.8,
+      "end": 1.08
+    },
+    {
+      "text": "kannst.",
+      "type": "word",
+      "start": 1.12,
+      "end": 1.6
+    },
+    {
+      "text": "Auch",
+      "type": "word",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "wenn",
+      "type": "word",
+      "start": 2.4,
+      "end": 2.48
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "text": "nur",
+      "type": "word",
+      "start": 2.693,
+      "end": 2.8
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 2.84,
+      "end": 3.12
+    },
+    {
+      "text": "einzige",
+      "type": "word",
+      "start": 3.16,
+      "end": 3.6
+    },
+    {
+      "text": "Wohnung",
+      "type": "word",
+      "start": 3.68,
+      "end": 4
+    },
+    {
+      "text": "hast,",
+      "type": "word",
+      "start": 4.04,
+      "end": 4.48
+    },
+    {
+      "text": "kannst",
+      "type": "word",
+      "start": 4.52,
+      "end": 4.72
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 4.84,
+      "end": 4.96
+    },
+    {
+      "text": "fünf",
+      "type": "word",
+      "start": 5.04,
+      "end": 5.28
+    },
+    {
+      "text": "Dinge",
+      "type": "word",
+      "start": 5.36,
+      "end": 5.6
+    },
+    {
+      "text": "mitnehmen.",
+      "type": "word",
+      "start": 5.72,
+      "end": 6.16
+    },
+    {
+      "text": "Erstens:",
+      "type": "word",
+      "start": 6.56,
+      "end": 7.12
+    },
+    {
+      "text": "Schreib",
+      "type": "word",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "text": "dir",
+      "type": "word",
+      "start": 7.84,
+      "end": 7.92
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 8,
+      "end": 8.08
+    },
+    {
+      "text": "Datum",
+      "type": "word",
+      "start": 8.16,
+      "end": 8.48
+    },
+    {
+      "text": "deines",
+      "type": "word",
+      "start": 8.52,
+      "end": 8.72
+    },
+    {
+      "text": "Kaufvertrags",
+      "type": "word",
+      "start": 8.8,
+      "end": 9.52
+    },
+    {
+      "text": "auf.",
+      "type": "word",
+      "start": 9.68,
+      "end": 10.04
+    },
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 10.24,
+      "end": 10.32
+    },
+    {
+      "text": "Datum",
+      "type": "word",
+      "start": 10.4,
+      "end": 10.72
+    },
+    {
+      "text": "beim",
+      "type": "word",
+      "start": 10.8,
+      "end": 10.88
+    },
+    {
+      "text": "Notar.",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.44
+    },
+    {
+      "text": "Zehn",
+      "type": "word",
+      "start": 11.84,
+      "end": 12
+    },
+    {
+      "text": "Jahre",
+      "type": "word",
+      "start": 12.08,
+      "end": 12.48
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "einen",
+      "type": "word",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "text": "Tag",
+      "type": "word",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "text": "später",
+      "type": "word",
+      "start": 13.36,
+      "end": 13.76
+    },
+    {
+      "text": "bist",
+      "type": "word",
+      "start": 14,
+      "end": 14.16
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 14.2,
+      "end": 14.24
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 14.32,
+      "end": 14.4
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 14.44,
+      "end": 14.48
+    },
+    {
+      "text": "sicheren",
+      "type": "word",
+      "start": 14.56,
+      "end": 14.96
+    },
+    {
+      "text": "Seite.",
+      "type": "word",
+      "start": 15.04,
+      "end": 15.64
+    },
+    {
+      "text": "Zweitens:",
+      "type": "word",
+      "start": 15.92,
+      "end": 16.68
+    },
+    {
+      "text": "Verkaufe",
+      "type": "word",
+      "start": 16.88,
+      "end": 17.36
+    },
+    {
+      "text": "nie",
+      "type": "word",
+      "start": 17.52,
+      "end": 17.76
+    },
+    {
+      "text": "kurz",
+      "type": "word",
+      "start": 17.84,
+      "end": 18.08
+    },
+    {
+      "text": "vor",
+      "type": "word",
+      "start": 18.16,
+      "end": 18.32
+    },
+    {
+      "text": "Ablauf",
+      "type": "word",
+      "start": 18.4,
+      "end": 18.72
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 18.8,
+      "end": 18.88
+    },
+    {
+      "text": "Frist.",
+      "type": "word",
+      "start": 18.96,
+      "end": 19.48
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 19.68,
+      "end": 19.76
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 19.84,
+      "end": 19.92
+    },
+    {
+      "text": "Käufer",
+      "type": "word",
+      "start": 20,
+      "end": 20.32
+    },
+    {
+      "text": "drängt,",
+      "type": "word",
+      "start": 20.4,
+      "end": 20.96
+    },
+    {
+      "text": "lohnt",
+      "type": "word",
+      "start": 21.04,
+      "end": 21.2
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 21.28,
+      "end": 21.32
+    },
+    {
+      "text": "sich",
+      "type": "word",
+      "start": 21.36,
+      "end": 21.52
+    },
+    {
+      "text": "fast",
+      "type": "word",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "text": "immer,",
+      "type": "word",
+      "start": 21.92,
+      "end": 22.2
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "paar",
+      "type": "word",
+      "start": 22.44,
+      "end": 22.56
+    },
+    {
+      "text": "Wochen",
+      "type": "word",
+      "start": 22.64,
+      "end": 22.8
+    },
+    {
+      "text": "zu",
+      "type": "word",
+      "start": 22.88,
+      "end": 22.96
+    },
+    {
+      "text": "warten.",
+      "type": "word",
+      "start": 23.04,
+      "end": 23.76
+    },
+    {
+      "text": "Ein",
+      "type": "word",
+      "start": 23.84,
+      "end": 24
+    },
+    {
+      "text": "Monat",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.48
+    },
+    {
+      "text": "kann",
+      "type": "word",
+      "start": 24.72,
+      "end": 24.96
+    },
+    {
+      "text": "zehntausende",
+      "type": "word",
+      "start": 25.04,
+      "end": 25.76
+    },
+    {
+      "text": "Euro",
+      "type": "word",
+      "start": 25.92,
+      "end": 26.16
+    },
+    {
+      "text": "wert",
+      "type": "word",
+      "start": 26.28,
+      "end": 26.4
+    },
+    {
+      "text": "sein.",
+      "type": "word",
+      "start": 26.52,
+      "end": 26.72
+    },
+    {
+      "text": "Drittens:",
+      "type": "word",
+      "start": 27.2,
+      "end": 27.92
+    },
+    {
+      "text": "Nutze",
+      "type": "word",
+      "start": 28.16,
+      "end": 28.48
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "text": "Eigennutzung.",
+      "type": "word",
+      "start": 28.8,
+      "end": 29.52
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 29.84,
+      "end": 30
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 30.04,
+      "end": 30.08
+    },
+    {
+      "text": "selbst",
+      "type": "word",
+      "start": 30.16,
+      "end": 30.48
+    },
+    {
+      "text": "drin",
+      "type": "word",
+      "start": 30.52,
+      "end": 30.64
+    },
+    {
+      "text": "wohnst,",
+      "type": "word",
+      "start": 30.72,
+      "end": 31.2
+    },
+    {
+      "text": "brauchst",
+      "type": "word",
+      "start": 31.28,
+      "end": 31.52
+    },
+    {
+      "text": "du",
+      "type": "word",
+      "start": 31.56,
+      "end": 31.6
+    },
+    {
+      "text": "keine",
+      "type": "word",
+      "start": 31.68,
+      "end": 31.84
+    },
+    {
+      "text": "zehn",
+      "type": "word",
+      "start": 32,
+      "end": 32.16
+    },
+    {
+      "text": "Jahre.",
+      "type": "word",
+      "start": 32.24,
+      "end": 32.76
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 32.96,
+      "end": 33.04
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 33.12,
+      "end": 33.2
+    },
+    {
+      "text": "gilt",
+      "type": "word",
+      "start": 33.24,
+      "end": 33.36
+    },
+    {
+      "text": "auch",
+      "type": "word",
+      "start": 33.44,
+      "end": 33.6
+    },
+    {
+      "text": "für",
+      "type": "word",
+      "start": 33.68,
+      "end": 33.76
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 33.8,
+      "end": 33.84
+    },
+    {
+      "text": "Wohnung,",
+      "type": "word",
+      "start": 33.92,
+      "end": 34.36
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 34.4,
+      "end": 34.48
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 34.52,
+      "end": 34.56
+    },
+    {
+      "text": "dein",
+      "type": "word",
+      "start": 34.64,
+      "end": 34.8
+    },
+    {
+      "text": "studierendes",
+      "type": "word",
+      "start": 34.92,
+      "end": 35.36
+    },
+    {
+      "text": "Kind",
+      "type": "word",
+      "start": 35.44,
+      "end": 35.68
+    },
+    {
+      "text": "wohnt.",
+      "type": "word",
+      "start": 35.76,
+      "end": 36.48
+    },
+    {
+      "text": "Viertens:",
+      "type": "word",
+      "start": 36.64,
+      "end": 37.2
+    },
+    {
+      "text": "Rechne",
+      "type": "word",
+      "start": 37.6,
+      "end": 37.92
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 38,
+      "end": 38.08
+    },
+    {
+      "text": "Abschreibung",
+      "type": "word",
+      "start": 38.24,
+      "end": 38.72
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 38.8,
+      "end": 38.88
+    },
+    {
+      "text": "ein.",
+      "type": "word",
+      "start": 38.96,
+      "end": 39.52
+    },
+    {
+      "text": "Wer",
+      "type": "word",
+      "start": 39.6,
+      "end": 39.76
+    },
+    {
+      "text": "vor",
+      "type": "word",
+      "start": 39.84,
+      "end": 40.08
+    },
+    {
+      "text": "Ablauf",
+      "type": "word",
+      "start": 40.12,
+      "end": 40.4
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 40.48,
+      "end": 40.56
+    },
+    {
+      "text": "Frist",
+      "type": "word",
+      "start": 40.64,
+      "end": 40.88
+    },
+    {
+      "text": "verkauft,",
+      "type": "word",
+      "start": 40.96,
+      "end": 41.6
+    },
+    {
+      "text": "zahlt",
+      "type": "word",
+      "start": 41.64,
+      "end": 41.92
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 42,
+      "end": 42.08
+    },
+    {
+      "text": "mehr",
+      "type": "word",
+      "start": 42.16,
+      "end": 42.32
+    },
+    {
+      "text": "Gewinn",
+      "type": "word",
+      "start": 42.4,
+      "end": 42.72
+    },
+    {
+      "text": "Steuern,",
+      "type": "word",
+      "start": 42.8,
+      "end": 43.253
+    },
+    {
+      "text": "als",
+      "type": "word",
+      "start": 43.307,
+      "end": 43.36
+    },
+    {
+      "text": "er",
+      "type": "word",
+      "start": 43.44,
+      "end": 43.52
+    },
+    {
+      "text": "denkt.",
+      "type": "word",
+      "start": 43.6,
+      "end": 44.04
+    },
+    {
+      "text": "Weil",
+      "type": "word",
+      "start": 44.24,
+      "end": 44.36
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 44.4,
+      "end": 44.48
+    },
+    {
+      "text": "Abschreibung",
+      "type": "word",
+      "start": 44.56,
+      "end": 45.12
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 45.2,
+      "end": 45.36
+    },
+    {
+      "text": "Gewinn",
+      "type": "word",
+      "start": 45.44,
+      "end": 45.76
+    },
+    {
+      "text": "auf",
+      "type": "word",
+      "start": 45.84,
+      "end": 45.92
+    },
+    {
+      "text": "dem",
+      "type": "word",
+      "start": 46,
+      "end": 46.08
+    },
+    {
+      "text": "Papier",
+      "type": "word",
+      "start": 46.16,
+      "end": 46.56
+    },
+    {
+      "text": "erhöht.",
+      "type": "word",
+      "start": 46.64,
+      "end": 47.44
+    },
+    {
+      "text": "Fünftens:",
+      "type": "word",
+      "start": 47.6,
+      "end": 48.36
+    },
+    {
+      "text": "Halte",
+      "type": "word",
+      "start": 48.56,
+      "end": 48.8
+    },
+    {
+      "text": "dich",
+      "type": "word",
+      "start": 48.88,
+      "end": 49.04
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 49.12,
+      "end": 49.2
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 49.24,
+      "end": 49.28
+    },
+    {
+      "text": "Drei-Objekt-Grenze",
+      "type": "word",
+      "start": 49.44,
+      "end": 50.56
+    },
+    {
+      "text": "fern.",
+      "type": "word",
+      "start": 50.64,
+      "end": 51.2
+    },
+    {
+      "text": "Wer",
+      "type": "word",
+      "start": 51.36,
+      "end": 51.44
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 51.52,
+      "end": 51.6
+    },
+    {
+      "text": "Immobilien",
+      "type": "word",
+      "start": 51.68,
+      "end": 52.16
+    },
+    {
+      "text": "handeln",
+      "type": "word",
+      "start": 52.24,
+      "end": 52.56
+    },
+    {
+      "text": "will,",
+      "type": "word",
+      "start": 52.68,
+      "end": 52.96
+    },
+    {
+      "text": "sollte",
+      "type": "word",
+      "start": 53.04,
+      "end": 53.28
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 53.36,
+      "end": 53.44
+    },
+    {
+      "text": "vorher",
+      "type": "word",
+      "start": 53.52,
+      "end": 53.92
+    },
+    {
+      "text": "mit",
+      "type": "word",
+      "start": 54,
+      "end": 54.08
+    },
+    {
+      "text": "einem",
+      "type": "word",
+      "start": 54.133,
+      "end": 54.24
+    },
+    {
+      "text": "Steuerberater",
+      "type": "word",
+      "start": 54.32,
+      "end": 55.04
+    },
+    {
+      "text": "planen.",
+      "type": "word",
+      "start": 55.12,
+      "end": 55.52
+    },
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 55.92,
+      "end": 56.08
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 56.16,
+      "end": 56.24
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 56.32,
+      "end": 56.4
+    },
+    {
+      "text": "Prinzip",
+      "type": "word",
+      "start": 56.48,
+      "end": 56.88
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 56.96,
+      "end": 57.12
+    },
+    {
+      "text": "Reichen",
+      "type": "word",
+      "start": 57.2,
+      "end": 57.52
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 57.6,
+      "end": 57.68
+    },
+    {
+      "text": "Immobilien:",
+      "type": "word",
+      "start": 57.76,
+      "end": 58.4
+    },
+    {
+      "text": "Sie",
+      "type": "word",
+      "start": 58.8,
+      "end": 58.88
+    },
+    {
+      "text": "kaufen",
+      "type": "word",
+      "start": 58.96,
+      "end": 59.28
+    },
+    {
+      "text": "gut,",
+      "type": "word",
+      "start": 59.36,
+      "end": 59.92
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 60,
+      "end": 60.08
+    },
+    {
+      "text": "halten",
+      "type": "word",
+      "start": 60.16,
+      "end": 60.48
+    },
+    {
+      "text": "lange",
+      "type": "word",
+      "start": 60.56,
+      "end": 60.88
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 61.2,
+      "end": 61.28
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 61.32,
+      "end": 61.36
+    },
+    {
+      "text": "verkaufen",
+      "type": "word",
+      "start": 61.44,
+      "end": 61.92
+    },
+    {
+      "text": "nur,",
+      "type": "word",
+      "start": 62,
+      "end": 62.4
+    },
+    {
+      "text": "wenn",
+      "type": "word",
+      "start": 62.427,
+      "end": 62.48
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 62.56,
+      "end": 62.64
+    },
+    {
+      "text": "Finanzamt",
+      "type": "word",
+      "start": 62.72,
+      "end": 63.36
+    },
+    {
+      "text": "nichts",
+      "type": "word",
+      "start": 63.413,
+      "end": 63.6
+    },
+    {
+      "text": "mehr",
+      "type": "word",
+      "start": 63.627,
+      "end": 63.68
+    },
+    {
+      "text": "mitzureden",
+      "type": "word",
+      "start": 63.76,
+      "end": 64.24
+    },
+    {
+      "text": "hat.",
+      "type": "word",
+      "start": 64.32,
+      "end": 64.56
+    },
+    {
+      "text": "Zeit",
+      "type": "word",
+      "start": 65.04,
+      "end": 65.44
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 65.6,
+      "end": 65.76
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 65.84,
+      "end": 65.92
+    },
+    {
+      "text": "Immobilien",
+      "type": "word",
+      "start": 66,
+      "end": 66.64
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 66.72,
+      "end": 66.88
+    },
+    {
+      "text": "beste",
+      "type": "word",
+      "start": 67.04,
+      "end": 67.36
+    },
+    {
+      "text": "Steuertrick,",
+      "type": "word",
+      "start": 67.44,
+      "end": 68.133
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 68.187,
+      "end": 68.24
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 68.32,
+      "end": 68.4
+    },
+    {
+      "text": "gibt.",
+      "type": "word",
+      "start": 68.44,
+      "end": 69.08
+    },
+    {
+      "text": "Wenn",
+      "type": "word",
+      "start": 69.44,
+      "end": 69.6
+    },
+    {
+      "text": "dir",
+      "type": "word",
+      "start": 69.64,
+      "end": 69.68
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 69.76,
+      "end": 69.84
+    },
+    {
+      "text": "Video",
+      "type": "word",
+      "start": 69.92,
+      "end": 70.16
+    },
+    {
+      "text": "gefallen",
+      "type": "word",
+      "start": 70.24,
+      "end": 70.56
+    },
+    {
+      "text": "hat,",
+      "type": "word",
+      "start": 70.64,
+      "end": 71.12
+    },
+    {
+      "text": "abonnier",
+      "type": "word",
+      "start": 71.2,
+      "end": 71.44
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 71.52,
+      "end": 71.6
+    },
+    {
+      "text": "Kanal.",
+      "type": "word",
+      "start": 71.68,
+      "end": 72.08
+    },
+    {
+      "text": "Im",
+      "type": "word",
+      "start": 72.4,
+      "end": 72.56
+    },
+    {
+      "text": "nächsten",
+      "type": "word",
+      "start": 72.613,
+      "end": 72.88
+    },
+    {
+      "text": "Video",
+      "type": "word",
+      "start": 72.96,
+      "end": 73.36
+    },
+    {
+      "text": "geht",
+      "type": "word",
+      "start": 73.44,
+      "end": 73.52
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 73.6,
+      "end": 73.68
+    },
+    {
+      "text": "um",
+      "type": "word",
+      "start": 73.72,
+      "end": 73.76
+    },
+    {
+      "text": "den",
+      "type": "word",
+      "start": 73.84,
+      "end": 74
+    },
+    {
+      "text": "größten",
+      "type": "word",
+      "start": 74.08,
+      "end": 74.56
+    },
+    {
+      "text": "Steuerraub",
+      "type": "word",
+      "start": 74.64,
+      "end": 75.28
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 75.36,
+      "end": 75.44
+    },
+    {
+      "text": "deutschen",
+      "type": "word",
+      "start": 75.52,
+      "end": 75.84
+    },
+    {
+      "text": "Geschichte:",
+      "type": "word",
+      "start": 75.92,
+      "end": 76.72
+    },
+    {
+      "text": "Cum-Ex.",
+      "type": "word",
+      "start": 76.84,
+      "end": 77.76
+    },
+    {
+      "text": "Wie",
+      "type": "word",
+      "start": 77.88,
+      "end": 78
+    },
+    {
+      "text": "Banker",
+      "type": "word",
+      "start": 78.08,
+      "end": 78.4
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 78.48,
+      "end": 78.56
+    },
+    {
+      "text": "Investoren",
+      "type": "word",
+      "start": 78.76,
+      "end": 79.28
+    },
+    {
+      "text": "sich",
+      "type": "word",
+      "start": 79.32,
+      "end": 79.52
+    },
+    {
+      "text": "Steuern",
+      "type": "word",
+      "start": 79.6,
+      "end": 79.92
+    },
+    {
+      "text": "erstatten",
+      "type": "word",
+      "start": 80,
+      "end": 80.32
+    },
+    {
+      "text": "ließen,",
+      "type": "word",
+      "start": 80.4,
+      "end": 80.88
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 80.96,
+      "end": 81.12
+    },
+    {
+      "text": "nie",
+      "type": "word",
+      "start": 81.28,
+      "end": 81.44
+    },
+    {
+      "text": "gezahlt",
+      "type": "word",
+      "start": 81.56,
+      "end": 81.92
+    },
+    {
+      "text": "wurden.",
+      "type": "word",
+      "start": 82,
+      "end": 82.72
+    },
+    {
+      "text": "Ich",
+      "type": "word",
+      "start": 82.76,
+      "end": 82.8
+    },
+    {
+      "text": "bin",
+      "type": "word",
+      "start": 82.88,
+      "end": 82.96
+    },
+    {
+      "text": "Richard.",
+      "type": "word",
+      "start": 83.04,
+      "end": 83.68
+    },
+    {
+      "text": "Bis",
+      "type": "word",
+      "start": 83.72,
+      "end": 83.84
+    },
+    {
+      "text": "zum",
+      "type": "word",
+      "start": 83.92,
+      "end": 84
+    },
+    {
+      "text": "nächsten",
+      "type": "word",
+      "start": 84.08,
+      "end": 84.32
+    },
+    {
+      "text": "Mal.",
+      "type": "word",
+      "start": 84.4,
+      "end": 84.88
+    }
+  ]
+}

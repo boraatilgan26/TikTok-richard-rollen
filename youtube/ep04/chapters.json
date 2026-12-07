@@ -1,0 +1,51 @@
+[
+ {
+  "id": "c0",
+  "name": "Intro",
+  "card": 0.0,
+  "start": 0.4,
+  "end": 23.141
+ },
+ {
+  "id": "c1",
+  "name": "Kapitel 1: Die Zehn-Jahres-Regel",
+  "card": 23.141,
+  "start": 24.541,
+  "end": 128.854
+ },
+ {
+  "id": "c2",
+  "name": "Kapitel 2: Die Abschreibungs-Falle",
+  "card": 128.854,
+  "start": 130.254,
+  "end": 233.396
+ },
+ {
+  "id": "c3",
+  "name": "Kapitel 3: Die Abkürzung – selbst wohnen",
+  "card": 233.396,
+  "start": 234.796,
+  "end": 337.148
+ },
+ {
+  "id": "c4",
+  "name": "Kapitel 4: Die Drei-Objekt-Falle",
+  "card": 337.148,
+  "start": 338.548,
+  "end": 428.117
+ },
+ {
+  "id": "c5",
+  "name": "Kapitel 5: Wie Reiche Immobilien halten",
+  "card": 428.117,
+  "start": 429.517,
+  "end": 531.71
+ },
+ {
+  "id": "c6",
+  "name": "Was du daraus lernen kannst",
+  "card": 531.71,
+  "start": 533.11,
+  "end": 616.246
+ }
+]

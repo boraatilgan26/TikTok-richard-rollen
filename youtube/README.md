@@ -33,6 +33,7 @@ Canvas 2D (kein WebGL) → ca. 0,1 s/Frame, ein 11-Minuten-Video rendert in 4 Te
 - ep01 (28.11.2026) – Warum zahlen Millionäre weniger Steuern als du? (Holding, Lombardkredit, Schenkung alle 10 J., Verschonung Betriebsvermögen + BVerfG 13.10.2026) → nächste: Wirecard
 - ep02 (01.12.2026) – Wirecard: Wie 1,9 Milliarden verschwanden (Aufstieg, Warnsignale, Absturz, Marsalek, Prozess/Urteil offen, 5 Warnsignale) → nächste: Familienstiftung (Vermögen über Generationen schützen)
 - ep03 (04.12.2026) – Die Familienstiftung (Aldi-Hook, Zusammenhalt, 15,8 % statt 47,5 %, Erbersatzsteuer alle 30 J., Nachteile, 4 Prinzipien) → nächste: Immobilien nach 10 Jahren steuerfrei verkaufen (§ 23 EStG)
+- ep04 (07.12.2026) – Immobilien nach 10 Jahren steuerfrei verkaufen (10-Jahres-Regel, AfA-Hinzurechnung 150k→178,8k ≈ 75k Steuer, Eigennutzung 3 Kalenderjahre, Drei-Objekt-Grenze, Erben/Schenken, GmbH vs. privat, beleihen statt verkaufen) → nächste: Cum-Ex (True Crime: größter Steuerraub)
 
 ## Zeitplan
 - Geplante Aufgabe täglich 13:17 (Berlin): prüft das Datum der letzten Folge oben; erst wenn ≥ 3 Tage vergangen sind (seit 01.12.2026; vorher 4), entsteht die nächste Folge (fertig bis 16 Uhr). Sonst sofort beenden.

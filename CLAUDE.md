@@ -56,4 +56,5 @@ Täglich ein 9:16-Video (~60 s) im Flat-Chibi-Stil: „Heute ist Richard [Rolle]
 - ep01 (28.11.2026) – Warum zahlen Millionäre weniger Steuern als du? → nächste Folge: Wirecard (1,9 Mrd.).
 - ep02 (01.12.2026) – Wirecard: Wie 1,9 Milliarden verschwanden → nächste Folge: Familienstiftung.
 - ep03 (04.12.2026) – Die Familienstiftung → nächste Folge: Immobilien nach 10 Jahren steuerfrei verkaufen.
+- ep04 (07.12.2026) – Immobilien nach 10 Jahren steuerfrei verkaufen → nächste Folge: Cum-Ex (True Crime, Unschuldsvermutung beachten).
 - Rhythmus (ab 01.12.2026): alle 3 Tage ein Video um 16 Uhr (geplante Aufgabe täglich 13:17, überspringt, solange die letzte Folge < 3 Tage alt ist).
