@@ -1,5 +1,7 @@
 # TikTok-Videos (deutsch)
 
+> NEU ab 22.12.2026: TikTok-Shop-Videos (Ben & Mia, 15–30 s, mehrere Hooks pro Produkt). Siehe `videos_shop/README.md`.
+
 > AKTUELL ab 01.12.2026: Serie „Meistgesucht – die meistgesuchte Person jedes Landes“. Siehe `videos2d/README.md`.
 > Jedes Video mit Cover. Nächstes Land: aus den Kommentaren (Nutzer fragen), sonst selbst wählen.
 

@@ -8,3 +8,6 @@ videos3d/*/audio/*.wav
 videos2d/*/stills/
 videos2d/*/*.mp4
 videos2d/*/audio/*.wav
+videos_shop/*/stills/
+videos_shop/*/*.mp4
+videos_shop/*/audio/*.wav

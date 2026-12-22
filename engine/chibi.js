@@ -92,6 +92,7 @@ export function person(ctx, x, y, o = {}) {
   // Haare hinten
   if (o.hair === 'mom') { ell(ctx, 0, 10, 122, 118, o.hairColor || '#6b4026'); }
   if (o.hair === 'grandma') { circ(ctx, 0, -112, 42, '#e6e6ea'); }
+  if (o.hair === 'bob') { circ(ctx, 0, -138, 46, o.hairColor || '#6b4026'); ctx.beginPath(); ctx.moveTo(-122, -20); ctx.bezierCurveTo(-140, 60, -150, 100, -128, 128); ctx.quadraticCurveTo(-80, 140, -50, 100); ctx.lineTo(50, 100); ctx.quadraticCurveTo(80, 140, 128, 128); ctx.bezierCurveTo(150, 100, 140, 60, 122, -20); ctx.closePath(); fillStroke(ctx, o.hairColor || '#6b4026'); }
   ell(ctx, 0, 0, 108, 100, C.skin);
   // Haare vorne
   drawHair(ctx, o);
@@ -167,6 +168,12 @@ function drawHair(ctx, o) {
       ctx.beginPath(); ctx.moveTo(-112, 10); ctx.bezierCurveTo(-120, -100, 120, -100, 112, 10); ctx.bezierCurveTo(90, -50, -90, -50, -112, 10); ctx.closePath(); fillStroke(ctx, '#e6e6ea');
       break;
     case 'bald': break;
+    case 'bob': // schulterlang mit Seitenpony und Dutt
+      ctx.beginPath(); ctx.moveTo(-116, 48); ctx.bezierCurveTo(-150, -165, 150, -165, 116, 48); ctx.bezierCurveTo(108, 0, 96, -30, 66, -52); ctx.bezierCurveTo(30, -22, -40, -18, -84, -28); ctx.bezierCurveTo(-102, -8, -110, 20, -116, 48); ctx.closePath(); fillStroke(ctx, col);
+      break;
+    case 'short': // kurz, Oberkopf geschlossen
+      ctx.beginPath(); ctx.moveTo(-110, 4); ctx.bezierCurveTo(-130, -150, 130, -150, 110, 4); ctx.bezierCurveTo(90, -48, -90, -48, -110, 4); ctx.closePath(); fillStroke(ctx, col);
+      break;
     default:
       ctx.beginPath(); ctx.moveTo(-108, 0); ctx.bezierCurveTo(-110, -100, 110, -100, 108, 0); ctx.bezierCurveTo(90, -50, -90, -50, -108, 0); ctx.closePath(); fillStroke(ctx, col);
   }
