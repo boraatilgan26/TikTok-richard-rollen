@@ -96,7 +96,6 @@ export function title(ctx, lines, y, t = 1, { rot = -0.03 } = {}) {
       text(ctx, l.s, 0, 4, { size, color: l.color || '#fff', stroke: l.bg ? 0 : size * 0.24 }); ctx.restore(); }
     yy += size * 1.36 + 14; });
 }
-export function adLabel(ctx) { ctx.save(); ctx.globalAlpha = 0.85; box(ctx, 40, 150, 150, 46, 12, 'rgba(0,0,0,0.55)', 0); text(ctx, 'Anzeige', 115, 174, { size: 30, weight: 800 }); ctx.restore(); }
 export function disclaimer(ctx, lines, y = 1425) {
   box(ctx, 40, y, 850, lines.length * 36 + 24, 16, 'rgba(0,0,0,0.55)', 0);
   lines.forEach((l, i) => text(ctx, l, 62, y + 32 + i * 36, { size: 26, weight: 800, align: 'left' }));
@@ -153,12 +152,11 @@ export function run({ scenes, chunks, duration, sfx = [], shakes = [], subY = 13
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
     const s = [...scenes].reverse().find(s => t >= s.start) || scenes[0], lt = t - s.start;
     // Punch-Zoom beim Schnitt + langsames Heranfahren + Wackler
-    const z = 1 + 0.10 * Math.pow(1 - clamp(lt / 0.22), 2) + Math.min(0.03, lt * 0.012); let sx = 0, sy = 0;
-    for (const q of shakes) if (t >= q && t < q + 0.35) { const a = 22 * (1 - (t - q) / 0.35); sx += Math.sin(t * 95) * a; sy += Math.cos(t * 80) * a; }
+    let z = 1 + 0.10 * Math.pow(1 - clamp(lt / 0.22), 2) + Math.min(0.03, lt * 0.012); let sx = 0, sy = 0;
+    for (const q of shakes) if (t >= q && t < q + 0.35) { const a = 22 * (1 - (t - q) / 0.35); z += a * 0.0022; sx += Math.sin(t * 95) * a; sy += Math.cos(t * 80) * a; }
     ctx.save(); ctx.translate(W / 2 + sx, 900 + sy); ctx.scale(z, z); ctx.translate(-W / 2, -900); s.draw(ctx, lt, t); ctx.restore();
     if (s.over) s.over(ctx, lt, t);
     if (!window.NO_SUBS) { const c = chunks.find(c => t >= c.s - 0.05 && t < c.end - 0.05); if (c && !s.noSubs) subs(ctx, c, t, s.subY || subY); }
-    adLabel(ctx);
     return ctx.canvas.toDataURL('image/jpeg', q);
   };
 }

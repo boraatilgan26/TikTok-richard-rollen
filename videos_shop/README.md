@@ -8,7 +8,8 @@ Der Nutzer schickt Produkte (Screenshots aus TikTok Shop, Affiliate). Pro Produk
 - Produkt immer als echtes, freigestelltes Foto (`videos_shop/pXX/assets/`), App-Elemente vorher entfernen.
 - Nur Aussagen, die auf Produktseite/Etikett lesbar sind. Preis/Bewertungen nicht einbauen (ändern sich, TikTok zeigt sie selbst).
 - Nahrungsergänzung: KEINE Wirkversprechen (Stress, Schlaf, Hormone …), auch nicht angedeutet; Warnhinweis einblenden.
-- „Anzeige“ dauerhaft oben links (`adLabel`). Wichtiges zwischen y=200 und y=1530 halten (TikTok-Oberfläche).
+- NIE „Anzeige“ ins Video oder Cover schreiben (Wunsch des Nutzers) – das übernimmt TikToks eigene Werbekennzeichnung beim Posten.
+- Wichtiges zwischen y=200 und y=1530 halten (TikTok-Oberfläche).
 
 ## Technik
 - `engine/shop.js`: Figuren, `horse`, `product`, `lens`, `title`, `fact`, `cart`, `disclaimer`, Wort-Untertitel, `setup().at(wort)` (fortlaufende Anker), `run`.
